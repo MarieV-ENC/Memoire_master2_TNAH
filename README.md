@@ -25,11 +25,11 @@ Le mémoire se structure en deux parties :
 
 ## Table des matières
 
-- [Résumé](#résumé)
-- [Remerciements](#remerciements)
-- [Liste des acronymes](#liste-des-acronymes)
-- [Bibliographie](#bibliographie)
-- [Introduction](#introduction)
+- Résumé
+- Remerciements
+- Liste des acronymes
+- Bibliographie
+- Introduction
 
 ### Partie I — Les Archives nationales et l'archivage numérique : une institution entre ruptures et continuités
 
