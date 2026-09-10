@@ -1,0 +1,57 @@
+\xpg@aux {}{french}
+\contentsline {chapter}{Résumé}{i}{chapter*.1}%
+\contentsline {chapter}{Remerciements}{iii}{chapter*.2}%
+\contentsline {chapter}{Liste des acronymes}{vii}{section*.3}%
+\contentsline {chapter}{Bibliographie}{xi}{chapter*.5}%
+\contentsline {chapter}{Introduction}{xxix}{chapter*.22}%
+\contentsline {part}{I\hspace {1em}Les Archives nationales et l’archivage numérique : une institution entre ruptures et continuités}{1}{part.1}%
+\contentsline {chapter}{\numberline {1}Les Archives nationales, contexte institutionnel}{5}{chapter.1}%
+\contentsline {section}{\numberline {I.}Les Archives nationales : institution et positionnement dans le réseau archivistique français.}{6}{section.1.1}%
+\contentsline {section}{\numberline {II.}Services encadrants : direction des fonds et département du numérique et de la conservation.}{13}{section.1.2}%
+\contentsline {subsection}{\numberline {1.}Direction des fonds : département justice et intérieur (DJI)}{13}{subsection.1.2.1}%
+\contentsline {subsection}{\numberline {2.}Direction du numérique et de la conservation - DAD département de l'administration des données}{20}{subsection.1.2.2}%
+\contentsline {subsubsection}{\numberline {a.}Département de l'administration des données}{21}{subsubsection.1.2.2.1}%
+\contentsline {paragraph}{Entrées numériques et projets d'archivage numérique}{21}{section*.23}%
+\contentsline {paragraph}{Pérennisation et accès aux archives numériques}{24}{section*.24}%
+\contentsline {paragraph}{Qualité des métadonnées et administration des référentiels}{27}{section*.25}%
+\contentsline {paragraph}{Groupe R\&D : recherche et développement}{29}{section*.26}%
+\contentsline {section}{\numberline {III.}Présentation de la mission de reprise de données.}{31}{section.1.3}%
+\contentsline {subsubsection}{\numberline {a.}Présentation de la mission et ses enjeux}{31}{subsubsection.1.3.0.1}%
+\contentsline {subsubsection}{\numberline {b.}Quel positionnement et quels enjeux au sein des services concernés ?}{32}{subsubsection.1.3.0.2}%
+\contentsline {subsubsection}{\numberline {c.}Modalités de coopération et de dialogue entre les services DAD/DJI}{37}{subsubsection.1.3.0.3}%
+\contentsline {chapter}{\numberline {2}L’archivage électronique aux Archives nationales : définition, cadre et panorama}{39}{chapter.2}%
+\contentsline {section}{\numberline {I.}Fontainebleau, centre des archives contemporaines}{40}{section.2.1}%
+\contentsline {section}{\numberline {II.}Archivage électronique : la méthodologie CONSTANCE}{43}{section.2.2}%
+\contentsline {section}{\numberline {III.}Panorama des archives électroniques conservées aux Archives nationales}{49}{section.2.3}%
+\contentsline {chapter}{\numberline {3}Système d’archivage électronique et reprise de données}{53}{chapter.3}%
+\contentsline {section}{\numberline {I.}Présentation du SAE VITAM}{54}{section.3.1}%
+\contentsline {section}{\numberline {II.}Le chantier de reprise de données}{57}{section.3.2}%
+\contentsline {part}{II\hspace {1em}Archives numériques et bases de données, quelle patrimonialisation ?}{61}{part.2}%
+\contentsline {chapter}{\numberline {4}Les enjeux de l’informatisation des administrations centrales}{65}{chapter.4}%
+\contentsline {section}{\numberline {I.}Informatisation des administrations publiques}{65}{section.4.1}%
+\contentsline {section}{\numberline {II.}Le cas des bases d’indexation et de gestion de courriers}{71}{section.4.2}%
+\contentsline {section}{\numberline {III.}L’archivage des bases de données : réflexions et enjeux}{74}{section.4.3}%
+\contentsline {chapter}{\numberline {5}Méthodologie de la reprise des données}{79}{chapter.5}%
+\contentsline {section}{\numberline {I.}Contextualisation documentaire et archivistique}{80}{section.5.1}%
+\contentsline {section}{\numberline {II.}Audit de structure}{89}{section.5.2}%
+\contentsline {section}{\numberline {III.}Audit de la qualité des données}{98}{section.5.3}%
+\contentsline {section}{\numberline {IV.}Diplomatique numérique}{105}{section.5.4}%
+\contentsline {chapter}{\numberline {6}Procédure d’archivage}{111}{chapter.6}%
+\contentsline {section}{\numberline {I.}Scénario d'archivage}{111}{section.6.1}%
+\contentsline {section}{\numberline {II.}Constitution du SIP}{117}{section.6.2}%
+\contentsline {section}{\numberline {III.}Entrées numériques}{121}{section.6.3}%
+\contentsline {chapter}{Conclusion}{123}{chapter*.27}%
+\contentsline {chapter}{\numberline {A}Annexe A}{125}{appendix.A}%
+\contentsline {chapter}{\numberline {B}Annexe B}{145}{appendix.B}%
+\contentsline {chapter}{\numberline {C}Annexe C}{151}{appendix.C}%
+\contentsline {chapter}{\numberline {D}Annexe D}{159}{appendix.D}%
+\contentsline {chapter}{\numberline {E}Annexe E}{163}{appendix.E}%
+\contentsline {chapter}{\numberline {F}Annexe F}{167}{appendix.F}%
+\contentsline {chapter}{\numberline {G}Annexe G}{171}{appendix.G}%
+\contentsline {chapter}{\numberline {H}Annexe H}{177}{appendix.H}%
+\contentsline {chapter}{\numberline {I}Annexe I}{183}{appendix.I}%
+\contentsline {chapter}{\numberline {J}Annexe J}{225}{appendix.J}%
+\contentsline {chapter}{\numberline {K}Annexe K}{241}{appendix.K}%
+\contentsline {chapter}{\numberline {L}Annexe L}{251}{appendix.L}%
+\contentsline {chapter}{\numberline {M}Annexe M}{261}{appendix.M}%
+\contentsline {chapter}{\numberline {N}Annexe N}{263}{appendix.N}%

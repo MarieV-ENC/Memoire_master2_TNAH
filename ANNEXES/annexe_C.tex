@@ -1,0 +1,124 @@
+% !TeX root = memoire.tex
+
+%Annexe C
+
+Détail des fichiers et champs de la base d’indexation et de gestion des courriers de particuliers adressés au ministre de l’Intérieur : application Interventions (1997-2005).\\
+
+\textbf{Fichier 1}
+
+Informations relatives à l’indexation du dossier, à l’agent rédacteur chargé de la réponse et des informations concernant la mise en cause mais aussi au correspondant qui a rédigé le ou les courriers.
+\begin{itemize}
+	\item NF DOSSIER : identifiant informatique - numéro machine 
+	\item NUMDOSSIER : identifiant en lien avec les saisines, numéro - numéro machine
+	\item AGENTREDACTEUR : personne chargée de la réponse
+	\item CODEAGENT : personne chargée de la réponse, code - code numérique de la personne
+	\item NOMAGENT : personne chargée de la réponse - nom de famill
+	\item QUALITEAGENT : personne chargée de la réponse - grade ou fonction
+	\item PRENOMAGENT : personne chargée de la réponse - prénom associé au nom de famille
+	\item POSITION : dossier emplacement physique - emplacement physique du dossier
+	\item DATEPOSITION : datte associée à l’emplacement physique, format jj/mm/aaaa
+	\item NFMOTCLE : mot clé, code - code(s) à deux chiffres associés à un libellé (voir documentation de la base)
+	\item LIBMOTCLE : mot clé, libellé - libellé(s) en toute lettre (voir documentation de la base)
+	\item NFOBJET : objet, code - codes à quatre chiffres associés au(x) libellé(s)
+	\item LIBOBJET : objet, libellé - libellé(s) en toute lettre (voir documentation de la base)
+	\item NFINTERESSE : personne concernée par le courrier, numéro de référence - numéro de référence de la personne physique ou morale qui est concernée par le ou les courriers
+	\item NFCORRESPONDANT : personne rédactrice du courrier, numéro de référence - numéro de référence de la personne physique ou représentant d’une entité morale qui a rédigé le ou les courriers
+	\item GENRE : personne rédactrice du courrier, genre - Monsieur, madame, titre, ou autres combinaisons
+	\item NOM : personne rédactrice du courrier, nom - information concernant l’auteur du ou des courriers
+	\item NOMJF : personne rédactrice du courrier, nom de jeune fille - information concernant l’auteur du ou des courriers
+	\item PRENOM : personne rédactrice du courrier, prénom - information concernant l’auteur du ou des courriers
+	\item TITREFONCTION : personne rédactrice du courrier, titre - information concernant l’auteur du ou des courriers
+	\item ORGANISME : personne rédactrice du courrier, organisme - information concernant l’auteur du ou des courriers
+	\item ADRESSE : personne rédactrice du courrier, adresse - information concernant l’auteur du ou des courriers
+	\item CP : personne rédactrice du courrier, code postal - information concernant l’auteur du ou des courriers
+	\item VILLE : personne rédactrice du courrier, ville - information concernant l’auteur du ou des courriers
+	\item PAYS : personne rédactrice du courrier, pays - information concernant l’auteur du ou des courriers
+	\item TELEPHONE : personne rédactrice du courrier, téléphone - information concernant l’auteur du ou des courriers
+	\item FAX : personne rédactrice du courrier, numéro de télécopie - information concernant l’auteur du ou des courriers
+	\item EMAIL : personne rédactrice du courrier, numéro de boîte à lettre électronique - information concernant l’auteur du ou des courriers
+	\item GRADE : personne rédactrice du courrier, grade - information concernant l’auteur du ou des courriers
+	\item PSEUDO : personne rédactrice du courrier, pseudonyme - information concernant l’auteur du ou des courriers
+	\item SIGNALEMENT : signalement - A ; B ; CAB.DLPAJ ; S0 ; S1 ; S2 ; S3 ; Signalé ; Très signalé
+	\item URGENCE : urgence - Normal ; Urgent ; Très urgent
+	\item AUTRESPECIF : documentation insuffisante - libre pas de formatage spécifique
+	\item COMMENTAIRE : zone libre
+	\item DATEMAJ : dernière mise à jour, date - date de dernière mise à jour des informations sur la base format jj/mm/aaaa
+	\item UTILISATEURMAJ : dernière mise à jour, auteur - nom de la personne qui a effectué la mise à jour
+\end{itemize}
+
+\newpage
+\textbf{Fichier 2}
+
+Informations d’enregistrement du courrier (papier) et l'action entreprise par le responsable du courrier au cabinet (donneur d’ordre).
+\begin{itemize}
+	\item NFDOSSIER : identifiant informatique - Numéro machine, lien entre les fichiers 1, 2, 3, 4, et 5
+	\item NFCOURRIER : identifiant informatique - Numéro machine, lien entre les fichiers 2, 3, 4, et 5
+	\item NUMCOURRIER : courrier numéro - numéro du courrier
+	\item DATEENREG : date d’enregistrement - Date d’enregistrement du courrier format jj/mm/aaaa
+	\item DATECOURRIER : date - Date du courrier format jj/mm/aaaa
+	\item NFINTERVENANT : intervenant, numéro - numéro à cinq chiffres
+	\item ACTIONINTERVENANT : intervenant, action - Appuie ; Attribut ; transmet
+	\item DONNEURORDRE : décideur, nom - Nom du décideur (une table de recherche présente les choix possibles en annexe n°3)
+	\item MEDIA : support de transmission - E-mail ; Lettre ; Télécopie
+\end{itemize}
+
+
+\textbf{Fichier 3}
+ 
+Informations concernant les réponses aux courriers et les informations sur les signataires.
+\begin{itemize}
+	\item NFDOSSIER : identifiant informatique - Numéro machine, lien entre les fichiers 1, 2, 3, 4, et 5
+	\item NFCOURRIER : identifiant informatique - Numéro machine, associé aux 3 champs suivant
+	\item NUMCOURRIER : réponse au courrier, numéro - Numéro du courrier
+	\item NFREPONSE : réponse au courrier, identifiant informatique - Numéro machine, lien entre les fichiers 2, 3, 4, et 5
+	\item NATUREREPONSE : réponse courrier, nature - accusé de réception AR ; Information ; RÉPONSE AU FOND
+	\item DATEMISASIGNE : réponse au courrier, date de mise à la signature - Date de mise à la signature format jj/mm/aaaa
+	\item DATEEXPEDITION : réponse au courrier, date de départ - Date de départ de la réponse format jj/mm/aaaa
+	\item NFSIGNATAIRE : réponse au courrier, signataire code  - Code numérique (0 ou nombre à deux chiffres) (une table de recherche présente les choix possibles en annexe n°4)
+	\item NOM : réponse au courrier, signataire nom - nom du signataire en clair
+	\item PRENOM : réponse au courrier, signataire prénom - prénom
+	\item GENRE : réponse au courrier, signataire genre
+	\item FORMULE : réponse au courrier, signataire titre - titre et fonction du signataire
+	\item NFINTERVENANT : courrier, intervenant numéro - Numéro machine, lien entre les fichiers 2 et 3
+\end{itemize}
+
+
+\textbf{Fichier 4}
+ 
+Gestion des émissions de saisines vers les services internes ou externes du ministère en plus des informations sur la nature de la saisine on y trouve l’ensemble des services à qui elles ont été adressées.
+\begin{itemize}
+	\item NFDOSSIER : dossier identifiant informatique - Numéro machine, Lien entre les fichiers 1, 2, 3, 4 et 5
+	\item NFCOURRIER : courrier identifiant informatique - Numéro machine, Lien entre les fichiers 2, 3, 4 et 5
+	\item NUMCOURRIER : réponse au courrier, numéro - numéro du courrier
+	\item NFSAISINE : saisine, identifiant informatique - Numéro machine, Lien entre les fichiers 4 et 5
+	\item NUMDOSSIER : dossier, identifiant en lien avec les saisines, numéro - Numéro machine, Lien entre les fichiers 1, 4 et 5
+	\item NATURESAISINE : saisine, nature - Pour Attribution ; Pour information ; Pour Réponse ; Rappel
+	\item DATEMISASIGNE : saisine, date de mise à signature - Date de mis à la signature de la demande de saisine format jj/mm/aaaa
+	\item DATEEXPEDITION : saisine, date de départ - Date de départ de la demande de saisine format jj/mm/aaaa
+	\item DATEATTENTREP : saisine, réponse attendue, réponse prévue - date prévue maximum de la réponse attendue
+	\item NFSERVICE : saisine, service code - Code numérique de 1 à 3 chiffres (une table de recherche présente les choix possibles en annexe n°5)
+	\item SERVICE : saisine, service nom abrégé - abrégé du service
+	\item ORGANISME : saisine, service, nom en clair - intitulé en clair du service
+	\item ADRESSE : saisine, service adresse - adresse du service
+	\item CODE POSTAL : saisine, service code postal - code postal du service
+	\item VILLE : saisine, service ville - ville du service
+	\item TÉLÉPHONE : saisine, service numéro de téléphone - numéro de téléphone du service
+	\item FAX : saisine, service numéro de télécopie - numéro de fax du service
+	\item EMAIL : saisine, service numéro de boîte à lettre électronique - adresse e-mail du service
+	\item COMMENTAIRE : saisine, commentaire - commentaire associé à la demande de saisine
+\end{itemize}
+
+
+\textbf{Fichier 5}
+
+Réponses aux saisines adressées aux différents services.
+\begin{itemize}
+	\item NFDOSSIER: dossier, identifiant informatique - Numéro machine, Lien entre les fichiers 1, 2, 3, 4 et 5
+	\item NFCOURRIER : courrier, identifiant informatique - Numéro machine, Lien entre les fichiers 2, 3, 4 et 5
+	\item NUMCOURRIER : réponse au courrier, numéro - Numéro du courrier
+	\item NFSAISINE : saisine, identifiant informatique - Numéro machine, Lien entre le fichier 4 et 5
+	\item NUMDOSSIER : dossier, identifiant en lien avec les saisines, numéro - Numéro machine, Lien entre les fichiers 1, 4 et 5
+	\item NFREPSAISINE : réponse à la saisine, identifiant informatique - Numéro machine, aucun lien
+	\item NATUREREPSERVICE : réponse à la saisine, nature - Information ; Réponse Autre ; Réponse Négative ; Réponse Positive
+	\item DATERECEPTION : réponse à la saisine, date de réception - Date de réception de la réponse à la saisine format jj/mm/aaaa
+\end{itemize}

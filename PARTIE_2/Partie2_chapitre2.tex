@@ -1,0 +1,404 @@
+% !TeX root = memoire.tex
+
+%Partie 2 chapitre 2
+%\part{Archives numériques et bases de données, quelle patrimonialisation ?}
+%\chapter{Méthodologie de la reprise des données}
+
+Le cadre méthodologique appliqué à la reprise de données des bases d’indexation et de gestion des courriers adressés au ministre de l’Intérieur s’est organisé en plusieurs étapes. Tout d’abord, il est nécessaire de contextualiser les versements d’archives électroniques à travers leurs conditions de production, de gestion, d’archivage et de conservation. Une analyse fine de la structure et de la qualité des données permet de s’assurer de l'intelligibilité dans le cadre de leur pérennisation. À partir de ces éléments, une réflexion peut être menée en matière d’archivage et de valorisation scientifique des données.
+Nous allons expliciter l’ensemble des démarches et choix réalisés au cours de  ces étapes pour aboutir au versement définitif de ces archives dans le SIA numérique des Archives nationales.
+
+\newpage
+\section{Contextualisation documentaire et archivistique}
+
+Une opération de reprise de données de corpus d’archives électroniques nécessite dans un premier temps un travail de recherche informationnelle sur les modalités de production et d’archivage des objets pour en comprendre le cycle documentaire et archivistique.
+Pour cela, il a été nécessaire de prendre en compte différents supports et sources d’informations disponible d’un service à un autre. Il s’agit tout d’abord de la cartographie des données du DAD, la documentation technique du DAEAA, des instruments de recherche ou encore des informations descriptives présentes en salle de lecture virtuelle.
+
+La cartographie des données est un fichier .xlsx réalisé en 2020 qui regroupe l'ensemble des informations disponibles sur les archives numériques entrées aux Archives nationales avant 2018 et par conséquent non versés dans le SAE actuel. 
+
+%Image cartographie DAD
+\begin{figure}[H]
+	\centering
+	\adjustbox{max width=0.7\textwidth}{\includegraphics{/home/vielmas/Desktop/MEMOIRE_LATEX/PARTIE_2/IMAGES_PARTIE2/Images_chapitre2/cartograPhie_DAD.png}}
+	\caption{Aperçu de la cartographie des données}
+\end{figure}
+
+Ce fichier se compose de plusieurs onglets qui comportent de nombreuses métadonnées techniques sur les modalités d’entrées et de conservation de ces versements aux Archives nationales : 
+\begin{itemize}
+	\item le tableau de bord, réalisé en 2020-2021, qui regroupe les principales métadonnées des autres onglets ;
+	\item l’APPFICH, fiche d’application, onglet qui regroupe les données référencées au moment du versement ;
+	\item le DCOD, dictionnaire des codes, qui référence les codes, les abréviations et les catégories utilisées dans les fichiers de données ; 
+	\item le DDON, dictionnaire des données, qui fournit la signification des codes, abréviations et catégories présentes dans les fichiers de données ; 
+	\item la DOC, documentation, qui signale la documentation associée au versement ; 
+	\item la FICFICH, fiche de fichiers et format de versement, qui fournit les métadonnées techniques pour chaque fichier du versement ; 
+	\item la FICSTRUC, fiche structure, qui détaille l’organisation générale de chaque fichier qui compose le versement (champs, typologie, signification…) ; 
+	\item la FTIMSON pour les archives images et sonores ;
+	\item OP pour le fichier des opérations\footnote{Pour plus de détails sur les champs de chaque onglets, voir l’ annexe B.}.
+\end{itemize}
+
+L’ensemble de ces informations techniques et archivistiques sont le résultat d’une rétro conversion des métadonnées référencée dans l’outil de gestion documentaire CINDOC utilisé par le Centre des archives contemporaines de Fontainebleau. À la fermeture du centre, l’opération de reprise de ces informations démontre bien les continuités de la méthodologie CONSTANCE dont les métadonnées restent encore aujourd’hui indispensables à la documentation des versements électroniques anciens.
+
+Le Département de l’archivage électronique et des archives audiovisuelles (DAEAA) de Fontainebleau, en parallèle de ces métadonnées référencées en base de données, conserve également une documentation papier pour chaque versement. La plupart de ces informations sont aujourd’hui présentes dans la cartographie du DAD, toutefois cette documentation papier documente la méthodologie de travail et de suivi des versements effectués.
+Dans le cadre de notre opération de reprise de données, cette documentation représente cinq cartons (un carton par versement) référencés de la manière suivante : 
+\begin{itemize}[label=-]
+	\item 20210096/425 : Intérieur. Courriers Nicolas Sarkozy. Dossier archivistique : instrument de recherche publié en SIV, fiche de structure, liste des données, suivi de l'intégration du versement, fiche d'application. Dossiers fichiers SAB1 à SAB5 : fiche technique du fichier, fiche de structure, vidages. Dossier documentation : notes et correspondance, instrument de recherche comprenant des captures d'écran de l'application. Dates : 2004-2005 s.d. N° application : 0227. N° versement : 20040347. Ensemble : Doc° archivage AN. Localisation Braibant : BR8\_25\_3.
+	\item 20210096/427 : Intérieur. Base d'indexation et de gestion des courriers adressés à Jean-Pierre Chevènement, ministre de l'Intérieur de 1997 à 2000. Dossier archivistique : fiche d'application, fichiers de données, liste des données, structures. Dossier technique par fichier : fiche technique, structures, vidages. Documentation : documents de prise en charge des documents, tableau des tâches d'intégration, répertoire des fichiers. Dates : 2005-2006. N° application : 0237. N° versement : 20050016. Ensemble : Doc° archivage AN. Localisation Braibant : BR8\_25\_3.
+	\item 20210096/428 : Intérieur. Base d'indexation et de gestion des courriers adressés à Daniel Vaillant (2000-2002). Dossier archivistique : fiche d'application, répertoire, structures. Dossier technique : 5 sous-dossiers VAB1.txt, VAB2.txt, VAB3.txt,VAB4.txt, VAB5.txt, chacun contenant 1 fiche technique, structures et vidages. Documentation : fiche de prise en charge et de transfert, répertoire, dictionnaire des données. Dates : 2006-2006. 0235. 20050019. Doc° archivage AN. BR8\_25\_3.
+	\item 20210096/606 : Intérieur et Aménagement du territoire. Fichiers numériques des bases d'indexation et de gestion électronique de document des courriers d'interventions des élus adressés à François Baroin (2007). 1. Fiches de structures (s.d.) 2. Instrument de recherche, bordereau de versement, fiche d'intention de versement de données électroniques (2008). s.d., 2008. 0281. 20080565. Doc° archivage AN. BR7\_21\_3.
+	\item 20210096/616 : Intérieur. Fichiers numériques des bases d'indexation et de gestion électronique de document des courriers d'intervention des élus adressés à Nicolas Sarkozy, ministre de l'intérieur et de l'aménagement du territoire (2006-2007) Dossier technique : bordereau de versement (IR), fiche de structures. 2008. 0280. 20080564. Doc° archivage AN. BR8\_25\_4.
+\end{itemize}
+
+%Image Aperçu des cartons d’archives du DAEAA
+\begin{figure}[H]
+	\centering
+	\adjustbox{max width=0.7\textwidth}{\includegraphics{/home/vielmas/Desktop/MEMOIRE_LATEX/PARTIE_2/IMAGES_PARTIE2/Images_chapitre2/cartons_DAEAA.png}}
+	\caption{Aperçu des cartons d'archives du DAEAA}
+\end{figure}
+
+\newpage
+Une boîte d’archives papier contient nécessairement : 
+\begin{itemize}
+	\item un dossier archivistique, qui contient une présentation du contenu du versement avec une description de chaque fichier numérique (contenu identique de l’onglet FICSTRUC de la cartographie), une fiche de procédure d’intégration de versements d’archives électroniques ou tableau de tâches à réaliser  : 
+	\begin{itemize}[label=-]
+		\item Établir la fiche ARAMIS (domaine archivistique)
+		\item Lecture des fichiers de données (domaine informatique)
+		\item Inventaire des métadonnées reçues (domaine documentaire)
+		\item Tests d’adéquation des données et métadonnées (domaine informatique)
+		\item Stockage des données en deux jeux (domaine informatique)
+		\item Établir la fiche d’APPLI (domaine documentaire/archivistique)
+		\item Établir une fiche technique (domaine informatique)
+		\item Intégration des métadonnées (ged) (domaine documentation)
+		\item Envoi d’un accusé de réception (domaine secrétariat)
+		\item Ranger la documentation reçue (domaine documentation)
+		\item Établir les dispositions juridiques et archivistiques (domaine archivistique)
+		\item Intégration du versement dans PRIAM 1 (domaine archivistique)
+		\item Intégration dans PRIAM 3 (domaine archivistique)
+	\end{itemize}
+	Il contient également une fiche d’application  (contenu identique à l’onglet  APPFICH de la cartographie) ; 
+	\item Des dossiers individuels pour chaque fichiers numériques comprenant une fiche technique (contenu identique à l’onglet  FICFICH de la cartographie), une fiche de structure (contenu identique de l’onglet FICSTRUC de la cartographie) et un vidage (extraction des données de la base fichier sur papier) ; 
+	\item Un dossier documentation pouvant contenir des notes et correspondances et la documentation reçue au moment du versement ;
+\end{itemize}
+
+Dans le cadre de nos recherches, la documentation papier des versements des bases d’indexation et de gestion de courriers ne comportaient pas d’indications particulières en dehors des informations déjà renseignées dans la cartographie, hormis une indication archivistique d’ordre d'entrées : lors de l’entrée du versement de Nicolas Sarkozy (période 2002-2004), les archivistes ont remarqué que les versements précédents de Jean-Pierre Chevènement (1997-2000) et de Daniel Vaillant (2000-2002) n’avais pas encore fait l’objet d’un archivage, ce qui explique leur entrée aux Archives nationales en 2005 (d’où les cotes 20050016 et 20050019 selon la cotation continue héritée de CONSTANCE).
+
+La salle de lecture virtuelle des Archives nationales comportait quant à elle des instruments de recherche généraux publiés en ligne apportant des informations archivistiques peu présentes dans les précédentes sources documentaires comme une présentation scientifique du contenu, l’historique du producteur, les modalités d’entrées et de conservation ou encore les fonds associés (notamment les fonds papier)
+
+%Image SLV
+\begin{figure}[H]
+	\centering
+	\adjustbox{max width=0.7\textwidth}{\includegraphics{/home/vielmas/Desktop/MEMOIRE_LATEX/PARTIE_2/IMAGES_PARTIE2/Images_chapitre2/SLV.png}}
+	\caption{Interface de la salle de lecture virtuelle des Archives nationales}
+\end{figure}
+
+L’ensemble des informations issues de ces différentes sources documentaires ont été présentées sous la forme d’une frise chronologique récapitulative des différentes étapes du cycle de vie documentaire et archivistique pour chaque versement étudié dans le cadre du stage.
+
+\newpage
+%Librable : firise chronologique
+\begin{figure}[H]
+	\centering
+	\adjustbox{max width=\textheight, max height=\textwidth, angle=90}{\includegraphics{/home/vielmas/Desktop/MEMOIRE_LATEX/PARTIE_2/IMAGES_PARTIE2/Images_chapitre2/frise_chrono.png}}
+	\caption{Frise chronologique © Marie Vielmas}
+\end{figure}
+
+\newpage
+Contextualisation des versements :
+\begin{itemize}
+	\item Fonds relatifs à l’indexation et à la gestion des courriers adressés à Jean-Pierre Chevènement (1997-2000) :
+	\begin{itemize}[label=-]
+		\item Fonds papier pris en charge par la Mission archive auprès du ministère de l’Intérieur le 20 octobre 1999 sous la cote interne 1999/79 MI (68 cartons)
+		\item Fichiers numériques pris en charge par la Mission archive auprès du ministère de l’Intérieur le 19 avril 2004 sous la cote interne 2004/76 MI 1.
+		\item Fonds papier versé aux Archives nationales en 2005 sous la cote interne 20060264 (12 cartons)
+		\item Fichiers numériques versés aux Archives nationales sur deux CD-ROM en 2005 sous la cote interne 20050016.
+	\end{itemize} 
+	
+	\item Fonds relatifs à l’indexation et à la gestion des courriers adressés à Daniel Vaillant (2000-2002) : 
+	\begin{itemize}[label=-]
+		\item Aucun fonds papier n’a été pris en charge par la Mission archive auprès du ministère de l’Intérieur
+		\item Fichiers numériques pris en charge par la Mission archive auprès du ministère de l’Intérieur le 19 avril 2004  sous la cote interne 2004/77 MI 1.
+		\item Aucun fonds papier n’a été versé aux Archives nationales.
+		\item Fichiers numériques versés aux Archives nationales sur deux CD-ROM en 2005 sous la cote interne 20050019.
+	\end{itemize}
+
+	\item Fonds relatifs à l’indexation et à la gestion des courriers adressés à Nicolas Sarkozy  (2002-2004) : 
+	\begin{itemize}[label=-]
+		\item Fonds papier pris en charge par la Mission archive auprès du ministère de l’Intérieur le 28 juillet 2004  sous la cote interne 2004/28 MI (186 cartons)
+		\item Fichiers numériques pris en charge par la Mission archive auprès du ministère de l’Intérieur en 2004 sous une cote interne inconnue.
+		\item Fonds papier versé aux Archives nationales en 2006 sous la cote interne 20060280 (18 cartons)
+		\item Fichiers numériques versés aux Archives nationales sur un CD-ROM en 2004 sous la cote interne 2004037.
+	\end{itemize}
+
+	\item Fonds relatifs à l’indexation et à la gestion des courriers adressés à Dominique de Villepin  (2004-2005) : 
+	\begin{itemize}[label=-]
+		\item Fonds papier pris en charge par la Mission archive auprès du ministère de l’Intérieur le 25 novembre 2005  sous la cote interne 2005/74 MI 1-11 (84 cartons).
+		\item Fichiers numériques pris en charge par la Mission archive auprès du ministère de l’Intérieur le 19 avril 2004  sous la cote interne 2005/108 MI 1.
+		\item Fonds papier versé aux Archives nationales en 2006 sous la cote interne 20060281 (11 cartons)
+		\item Fichiers numériques versés aux Archives nationales sur un disque dur en 2006 sous la cote interne 2006289.
+	\end{itemize}
+	
+	\item Fonds relatifs à l’indexation et à la gestion des courriers adressés à Nicolas Sarkozy  (2005-2007) : 
+	\begin{itemize}[label=-]
+		\item Fonds papier pris en charge par la Mission archive auprès du ministère de l’Intérieur les 10 et 1er juin 2007  sous les cotes internes 2007/74 MI et 2007/108 MI  (434 cartons et 62 cartons respectivement).
+		\item Fichiers numériques pris en charge par la Mission archive auprès du ministère de l’Intérieur le 31 juillet 2008. 
+		\item Fonds papier versés aux Archives nationales en 2016 sous la cote interne 20160658 (8 cartons) et 20210517 (35 cartons).
+		\item Fichiers numériques versés aux Archives nationales sur un disque dur en 2008 sous la cote interne 20080564.
+	\end{itemize}
+	
+	\item Fonds relatifs à l’indexation et à la gestion des courriers adressés à François Baroin  (2007) : 
+	\begin{itemize}[label=-]
+		\item Fonds papier pris en charge par la Mission archive auprès du ministère de l’Intérieur les 10 et 1er juin 2007 sous la cote interne 2007/108 MI  (62 cartons) - même versement que Nicolas Sarkozy.
+		\item Fichiers numériques pris en charge par la Mission archive auprès du ministère de l’Intérieur le 31 juillet 2008. 
+		\item Fonds papier versé aux Archives nationales en 2016 sous la cote interne 20160658 (8 cartons) - même versement que Nicolas Sarkozy
+		\item Fichiers numériques versés aux Archives nationales sur un disque dur en 2008 sous la cote interne 20080565.
+	\end{itemize}
+\end{itemize}
+
+Cette étape de contextualisation, qui s’appuie sur différentes sources documentaires dispersées entre plusieurs services et supports, a permis de retracer le cycle de vie archivistique complet de chacun des versements étudiés — de leur prise en charge par la mission des archives auprès du ministère de l'Intérieur jusqu'à leur entrée aux Archives nationales. Elle constitue un préalable indispensable à l'étape suivante, qui consiste à analyser plus finement la structure et la qualité des données elles-mêmes.
+
+\newpage
+\section{Audit de structure}
+Après cette première étape de contextualisation, une seconde étape consistait à réaliser une analyse fine de la structure et de la qualité des données en identifiant les champs et les formats de données mais également en repérant les éventuelles incohérences ou lacunes en élaborant une documentation appropriée.
+
+Les fichiers de données ont été archivés à plat, selon la méthodologie CONSTANCE,  sous un format de fichier de type classeur OpenOffice ou plus précisément TSV (tabulated separated value) avec une extension de type .txt (pour avoir un affichage des colonnes, il est nécessaire d’ouvrir le fichier dans LibreOffice Calc en choisissant le séparateur adéquat : tabulation).
+
+%Image aperçu des données 1
+\begin{figure}[H]
+	\centering
+	\adjustbox{max width=0.7\textwidth}{\includegraphics{/home/vielmas/Desktop/MEMOIRE_LATEX/PARTIE_2/IMAGES_PARTIE2/Images_chapitre2/donnees_apercu.png}}
+	\caption{Aperçu des données struturées}
+\end{figure}
+
+L’audit de structure et de qualité des données sont l’identification des champs et leur signification au regard de la fiche structure de la cartographie et de la documentation associée, comprendre la logique des étapes administratives productrices des données, relever les formats de données et relever les éventuels manques ou lacunes non documentés.
+
+Cet audit de données a révélé l’existence de deux bases de données spécifiques : une pour les courriers adressés par des particuliers, une autre pour les courriers adressés par des élus ou parlementaires. Il s’agit de deux bases d’indexation et de gestion du courrier au sein du ministère de l’Intérieur, au sein de deux services administratifs différents : la section dite « Interventions » pour les courriers de particuliers et la section dite « parlementaire » pour les courriers d’élus. Il s’agit ainsi de deux bases de données qui répondent au même objectif de dématérialisation de la gestion des courriers mais qui se caractérisent par des logiques et procédures administratives distinctes à travers l’usage de champs de données différents.
+
+La base d’indexation et de gestion des courriers adressés par des particuliers se compose de cinq fichiers qui correspondent à cinq étapes administratives : l’enregistrement du dossier (fichier 1), l’enregistrement du courrier (fichier 2), l’enregistrement du courrier de réponse (fichier 3), l’enregistrement de saisine (fichier 4) et l’enregistrement de réponse de saisine (fichier 5). Une modélisation fournie dans la documentation du versement donne un premier aperçu de la division des fichiers par étapes administratives et des différentes métadonnées qui jouent le rôle de clés d’accès et de référence dans les différents fichiers de données. Dans le cadre de notre mission de reprise de données, nous avons proposé une nouvelle modélisation reprenant ce découpage par fichier tout en fournissant un aperçu des champs de données et leur typologie par fichier. Cette dernière fait partie des informations de représentation fournies dans le cadre du versement pérenne dans le SIA numérique des Archives nationales.
+
+\newpage
+%Image Ancienne modélisation de la base particuliers BDD particuliers
+\begin{figure}[H]
+	\centering
+	\adjustbox{max width=0.7\textwidth}{\includegraphics{/home/vielmas/Desktop/MEMOIRE_LATEX/PARTIE_2/IMAGES_PARTIE2/Images_chapitre2/modelisation_BDD_particuliers_CONSTANCE.png}}
+	\caption{Ancienne modélisation de la base particuliers}
+\end{figure}
+%Image Nouvelle modélisation de la base particulier BDD particuliers (à dupliquer en grand sur une seule page)
+\newpage
+\begin{figure}[H]
+	\centering
+	\adjustbox{max width=0.9\textwidth}{\includegraphics{/home/vielmas/Desktop/MEMOIRE_LATEX/PARTIE_2/IMAGES_PARTIE2/Images_chapitre2/MODELE_LOGIQUE_20050016_jpeg.jpg}}
+	\caption{Nouvelle modélisation de la base particuliers © Marie Vielmas}
+\end{figure}
+
+\newpage
+La modélisation actualisée se base sur les fichiers de métadonnées les plus anciens correspondant au versement qui concerne Jean-Pierre Chevènement (1997-2000) coté 20050016. Ces fichiers de données sont les premiers témoins de la dématérialisation administrative du traitement et de la gestion des courriers au sein du ministère de l’Intérieur.
+Ce modèle est suivi par les autres versements des ministères Vaillant, Sarkozy et Villepin malgré quelques variations observables en termes de champs : 
+\begin{itemize}
+	\item modification du nommage des champs (exemple : le champs NOM devient NOM1)
+	\item l’ordre de certains champs est inversé pour certaines tables
+	\item ajout de nouveaux champs de métadonnées parfois non documentés comme les champs RÉDACTEUR (table dossier : personne chargée de la réponse rédactrice - vrai ou faux), NUMÉRISÉ (table dossier, numérisation - vrai ou faux), PÔLE (table dossier : documentation insuffisante), CODE (table dossier : documentation insuffisante), LIBELLÉ (table dossier : documentation insuffisante) pour le versement Sarkozy (20040347)
+\end{itemize}
+
+Pour le dernier versement qui concerne Dominique Villepin (2004-2005), cote 20060289, les champs précédemment renommés ou inversés retrouve leur nommage et leur ordre d’origine.
+Dans le cadre du versement pérenne dans le SIA numérique, chaque versement se compose du modèle logique spécifique dans la documentation associée au versement\footnote{Pour connaître l’arborescence détaillée du versement effectué dans le SIA numérique des Archives nationales, voir les annexes E et F pour les bases particuliers et élus.}.
+
+La base d’indexation et de gestion des courriers adressés par des élus ou parlementaires diffère de la précédente base, elle a notamment la spécificité d’être complétée par les fichiers numérisés des courriers eux-mêmes. Cette base concerne les deux versements les plus récents : ceux de Nicolas Sarkozy (2006-2007) coté 20080254 et de François Baroin (2007) coté 20080565.
+Le fichier de données de la base ne se compose que d’une seule table regroupant des champs différents de la base précédente. Ce fichier est complété par des tables de concordance avec des fichiers numérisés et océrisés par le biais du numéro d’enregistrement du courrier.
+
+Le versement initial ne fournit pas de modélisation, nous en avons ainsi proposé une (voir ci-dessous). Aucune fiche de structure n’était référencée dans la cartographie du DAD. Une fiche de structure fournie dans les informations de représentation du versement pérenne dans le SIA numérique\footnote{Pour connaître l’arborescence détaillée du versement effectué dans le SIA numérique des Archives nationales, voir les annexes E et F pour les bases particuliers et élus.}. 
+
+%Image modélisation base élus
+\newpage
+\begin{figure}[H]
+	\centering
+	\adjustbox{max width=0.5\textwidth}{\includegraphics{/home/vielmas/Desktop/MEMOIRE_LATEX/PARTIE_2/IMAGES_PARTIE2/Images_chapitre2/MODELE_LOGIQUE_20080564.png}}
+	\caption{Modélisation de la base élus}
+\end{figure}
+
+\newpage
+Cet audit de structure a permis d’identifier les champs qui pourraient servir à une indexation thématique de la base dans un souci de valorisation scientifique et d’exploitabilité statistique du fonds. 
+En ce qui concerne la base d’indexation et de gestion des courriers adressés à des particuliers, plusieurs index étaient fournis lors du versement d’origine. Ces derniers ont été repris et mis en forme en tableur sous format csv afin d’en garantir un accès plus direct et une plus grande exploitabilité automatique. Il s’agit de cinq index référencés pour chaque versement : 
+\begin{itemize}
+	\item une table des mots-clés, catégorisation thématique des courriers;
+	\item une table des objets, catégorisation thématique du courrier;
+	\item une table des donneurs d’ordre, prénom et nom du décideur;
+	\item une table des services concernés par la demande ou à saisir;
+	\item une table des membres de cabinets.
+\end{itemize}
+
+Pour la base d’indexation et de gestion des courriers adressés par des élus ou parlementaires, la documentation du versement d’origine ne fournissait pas d’index. Nous avons choisi de fournir certains index comme :
+\begin{itemize}
+	\item un index des élus référencés dans la base;
+	\item un index des partis politiques référencés dans la base;
+	\item un index des signataires.
+\end{itemize} 
+
+Nous n’avons pas pu fournir d’index sur la catégorisation des objets du courrier à cause d’un manque de documentation sur la signification des codes chiffrés présents dans la base.
+
+L’ensemble de ces index sont fournis en informations de représentations dans le cadre du versement pérenne dans le SIA numérique\footnote{Pour connaître l’arborescence détaillée du versement effectué dans le SIA numérique des Archives nationales, voir les annexes E et F pour les bases particuliers et élus.}. Pour obtenir ces index, nous avons utilisé un logiciel libre de gestion de base de données nommé Dbeaver. 
+
+\newpage
+Une première étape consistait à importer les fichiers de données dans l’outil, ce qui a contribué à souligner une problématique en lien avec l’encodage des fichiers que nous détaillerons un peu plus loin. Une seconde étape consiste à réaliser des requêtes en langage SQL en ciblant les colonnes qui ont un intérêt pour l’indexation. Les résultats de ces colonnes servent ensuite de base afin de créer des fichiers tableur csv librement interrogeables. 
+
+%Image Aperçu du fichier de données importé dans l’outil Dbeaver
+\begin{figure}[H]
+	\centering
+	\adjustbox{max width=0.5\textwidth}{\includegraphics{/home/vielmas/Desktop/MEMOIRE_LATEX/PARTIE_2/IMAGES_PARTIE2/Images_chapitre2/donnees_dans_dbeaver.png}}
+	\caption{Aperçu du fichier de données importé dans Dbeaver}
+\end{figure}
+
+\textbf{REQUÊTES SQL}
+
+\begin{lstlisting}
+	SELECT DISTINCT "ELU\_NOM" AS nom, "ELU\_PRENOM" AS prenom
+	FROM "2201" t 
+	ORDER BY nom ASC, prenom ASC;
+\end{lstlisting}
+
+Cette requête sélectionne et affiche les valeurs des colonnes « ELU\_NOM » et « ELU\_NOM » du fichier de données, ordonnées par ordre alphabétique.
+
+%Image code requête
+\begin{figure}[H]
+	\centering
+	\adjustbox{max width=0.7\textwidth}{\includegraphics{/home/vielmas/Desktop/MEMOIRE_LATEX/PARTIE_2/IMAGES_PARTIE2/Images_chapitre2/requete_SQL.png}}
+\end{figure}
+
+\begin{lstlisting}
+	select distinct "SIGNATAIRE"
+	from "2201" t ;
+\end{lstlisting}
+
+Cette requête sélectionne et affiche les valeurs de la  colonne «SIGNATAIRE».
+
+\begin{lstlisting}
+	select distinct "PROVENANCE" as parti\_politique
+	from "2201" t ;
+\end{lstlisting}
+
+Cette requête sélectionne et affiche les valeurs de la  colonne «PROVENANCE» pour afficher les valeurs associées aux partis politiques.
+
+%Image Aperçu de la mise en forme de la table des signataires
+\begin{figure}[H]
+	\centering
+	\adjustbox{max width=0.7\textwidth}{\includegraphics{/home/vielmas/Desktop/MEMOIRE_LATEX/PARTIE_2/IMAGES_PARTIE2/Images_chapitre2/table_signataire.png}}
+	\caption{Mise en forme de la table des signataires}
+\end{figure}
+
+\newpage
+\section{Audit de la qualité des données}
+Au-delà de l'identification des champs et de la structure des données, cet audit a également permis de mettre au jour plusieurs problématiques de qualité, susceptibles d'affecter la lisibilité et l'intelligibilité des données.
+
+Pour commencer, il est possible de remarquer plusieurs manquements, des erreurs de saisie ou encore des incohérences dans les fichiers de données, en particulier pour le premier versement qui concerne Jean-Pierre Chevènement. Ce constat est dû au fait que le programme d’indexation et de gestion de courrier a été mis en production au cours de l’année 1997 et que toutes les informations antérieures n’ont pas toutes été ressaisies, ce qui explique la présence d’annotations comme « agent ancienne base » ou encore « Objet antérieur au 1er août 1999 ». De même, la hiérarchisation et l’organisation de certains champs n’étaient pas encore bien définies lors des premiers temps de l’utilisation de l’outil entraînant certaines confusions dans le renseignement des champs. Enfin la saisie manuelle pratiquée par les secrétaires a entraîné des erreurs de saisie ce qui explique les incohérence de numéro de dossier (plusieurs dossiers portant le numéro 0) ou de datation (plusieurs courriers datés 1909, 1919 ou encore 1941). L’échantillonnage des fonds papier conservés aux Archives nationales limite les possibilités de retrouver les véritables dates ou numéro de dossiers.
+
+Ajoutons à cela la présence de plusieurs caractères spéciaux (notamment les e accent aigu) remplacés par d’autres symboles. Ceci amène à des problématiques d’encodage binaire des données et de leurs modalités d’extraction au moment de leur archivage. La présence de ces erreurs et incohérences nuisent à la lisibilité et à l’intelligibilité des données. Afin de pallier cette problématique, nous avons souhaité connaître l’encodage de chaque fichier de données. Ces derniers ont donc été analysés par plusieurs logiciels\footnote{Nous avons utilisé le Chardet, logiciel fonctionnant en ligne de commande et en python, qui permet d’identifier des formats de fichiers ,ou encore l’outil iconv qui est capable de modifier l'encodage de fichier txt pour effectuer des tests de corrections. L’intelligence artificielle a également été utilisée pour comparer l’encodage de certaines erreurs avec comparaison avec les grilles de code binaire des formats ciblés.} qui ont permis d’en déterminer l’encodage :
+ 
+\begin{itemize}
+	\item Les fichiers de données relatifs à l’enregistrement du dossier, pour la base des particuliers, présentent un double encodage en MacRoman et Windows-1252. Nous pouvons émettre l’hypothèse que le fichier de données a été originellement créé sous un système Mac puis exploité et exporté sous un système Windows. Ceci à pour conséquence la présence de deux encodages différents avec leurs propres erreurs, dont l’un est aujourd’hui devenu obsolète (MacRoman).
+	\item Les autres fichiers sont encodés en Windows 1252 (ISO 8859-1)
+\end{itemize}
+
+S’agissant d’archives définitives, il n’est aucunement question d’améliorer la qualité des données en procédant aux corrections des erreurs d’encodage. Nous avons ainsi choisi de documenter les informations d’encodage dans le paquet de métadonnées descriptives qui compose le versement pérenne dans le SIA numérique et de proposer, en parallèle du fichier original, une version des données sous format csv avec un jeu de caractère « Europe occidentale ISO 8859-1 ». 
+Il aurait également été possible de fournir une version corrigée du fichier de données sous encodage Windows. Ceci aurait demandé un travail de conversion des données sous encodage Windows, d’identification des erreurs Mac, de recherche des correspondances et corrections à effectuer dans le codage binaire du fichier et de réaliser des opérations automatiques de traitement correctif en masse des données. Un tel travail de traitement de données n’a pas pu être réalisé dans le cadre de la temporalité du stage.
+
+%Image Aperçu des erreurs de caractères
+\begin{figure}[H]
+	\centering
+	\adjustbox{max width=0.7\textwidth}{\includegraphics{/home/vielmas/Desktop/MEMOIRE_LATEX/PARTIE_2/IMAGES_PARTIE2/Images_chapitre2/erreurs_encodage.png}}
+	\caption{Aperçu des erreurs de caractères parmi les données}
+\end{figure}
+%Image Aperçu de l’encodage binaire d’un fichier de données et des tables de concordance correspondantes
+\begin{figure}[H]
+	\centering
+	\adjustbox{max width=0.7\textwidth}{\includegraphics{/home/vielmas/Desktop/MEMOIRE_LATEX/PARTIE_2/IMAGES_PARTIE2/Images_chapitre2/code_binaire.png}}
+	\caption{Encodage binaire d'un fichier de données}
+\end{figure}
+\begin{figure}[H]
+	\centering
+	\adjustbox{max width=0.7\textwidth}{\includegraphics{/home/vielmas/Desktop/MEMOIRE_LATEX/PARTIE_2/IMAGES_PARTIE2/Images_chapitre2/tables_concordance_encodage.png}}
+	\caption{Tables de concordance des encodage macRoman et ISO 8859-1}
+\end{figure}
+
+\newpage
+L’audit de qualité de données consiste également à évaluer la conformité des fichiers versés.
+La question s’est posée plus particulièrement pour la base d’indexation et de gestion des courriers adressés par des élus. Rappelons ici que cette base est accompagnée des fichiers numérisés et océrisés des courriers eux-même par le biais d’une application nommée DOCUMIND. Une table de données établie, par le numéro du courrier, les noms des fichiers dématérialisés correspondant (voir illustrations ci-dessous).
+
+%Image Table de concordance entre les courriers et les fichiers dématérialisés correspondant
+\begin{figure}[H]
+	\centering
+	\adjustbox{max width=0.7\textwidth}{\includegraphics{/home/vielmas/Desktop/MEMOIRE_LATEX/PARTIE_2/IMAGES_PARTIE2/Images_chapitre2/table_SCA_OCR.png}}
+	\caption{Table de concordance entre les courriers et les fichiers dématérialisés correspondant}
+\end{figure}
+%Image anonyisée SCAN
+\begin{figure}[H]
+	\centering
+	\adjustbox{max width=0.7\textwidth}{\includegraphics{/home/vielmas/Desktop/MEMOIRE_LATEX/PARTIE_2/IMAGES_PARTIE2/Images_chapitre2/SCAN_anonyme.png}}
+	\caption{Fichier SCAN © Archives nationales}
+\end{figure}
+%Image anonymisée OCR
+\begin{figure}[H]
+	\centering
+	\adjustbox{max width=0.7\textwidth}{\includegraphics{/home/vielmas/Desktop/MEMOIRE_LATEX/PARTIE_2/IMAGES_PARTIE2/Images_chapitre2/OCR_anonyme.png}}
+	\caption{Fichier OCR © Archives nationales}
+\end{figure}
+
+\newpage
+Notre préoccupation est d’évaluer la qualité de la concordance entre la table de données et les fichiers versés aux Archives nationales. Il s’agirait notamment de vérifier d’éventuels manques  vis-à-vis de des données de la table ou au contraire déterminer si des fichiers présents de le versement ne sont pas référencés dans la table. Il s’agit ainsi d’étudier ces aspects sur l’ensemble des 55 360 documents dématérialisés.
+La nécessité de vérifier la qualité des informations pourrait motiver le développement d’outils pour automatiser ces vérifications et les éteindre sur d'autres corpus similaires.
+Un script python, à partir des éléments normalisés du nommage des fichiers pourrait comparer automatiquement les références des fichiers de la table avec le contenu des dossiers du versement. 
+
+La temporalité du stage n’a pas permis le développement de cet outil.
+
+Ce processus de dématérialisation encore partiel de la procédure de traitement administratif des courriers adressés au ministre de l’Intérieur porte notre attention sur l’hybridité des fonds papier et numériques, ce qui nous invite à nous interroger sur la manière dont l’un et l’autre se complètent. C’est l'objet de l’analyse diplomatique proposée dans la paragraphe suivant.
+
+\newpage
+\section{Diplomatique numérique}
+Les versements concernés par notre opération de reprise de données à la particulier de mettre en dialogue à la fois des fonds numériques et des fonds papier. Il s’agit ainsi d’étudier le caractère hybride de ces fonds et déterminer de quelle manière l’un et l’autre se complètent.
+
+%Image Fonds papier de Jean-Pierre Chevènement (cote 20060264) © Archives nationales
+\begin{figure}[H]
+	\centering
+	\adjustbox{max width=0.7\textwidth}{\includegraphics{/home/vielmas/Desktop/MEMOIRE_LATEX/PARTIE_2/IMAGES_PARTIE2/Images_chapitre2/fonds_papier.png}}
+	\caption{Fonds papier de Jean-Pierre Chevènement (cote 20060264) © Archives nationales}
+\end{figure}
+
+Rappelons tout d’abord que la base d’indexation et de gestion de courriers adressés par des particuliers est complétée par trois corpus de courriers papier relatifs aux ministères de Jean-Pierre Chevènement (cote 20060264/1 - 20060264/13), Nicolas Sarkozy (cote 20060280/1 - 20060280/24 et cote 20210517/1 - 20210517/35) et Dominique de Villepin (cote 20060281/1 - 20060281/11) ; tandis que celle relative à l’indexation et la gestion de courriers adressés à des élus renvoie à  un seul corpus relatif aux ministères de Nicolas Sarkozy et de François Baroin entre 2006 et 2007 (cote 20160658/1 - 20160658/24). 
+Ces corpus rassemblent ainsi l’ensemble des courriers adressés aux ministres de l’Intérieur entre 1997 et 2007, accompagnés de leur dossier d’instruction et des procédures de saisines associées. Complétés des métadonnées renseignées dans les bases de gestion et d’indexation, ils permettent de comprendre le processus administratif relatif au traitement du courrier au sein du ministère de l’Intérieur et de comprendre quelles données de description ont été sélectionnées pour figurer dans la base de données pour chaque étape administrative. Un logigramme récapitulatif de la succession des diverses étapes de ce processus administratif a été réalisé en ce sens (voir illustration ci-dessous).
+
+\newpage
+%Livrable logirgramme administratif
+\begin{figure}[H]
+	\centering
+	\adjustbox{max width=\textheight, max height=\textwidth, angle=90}{\includegraphics{/home/vielmas/Desktop/MEMOIRE_LATEX/PARTIE_2/IMAGES_PARTIE2/Images_chapitre2/logigramme.png}}
+	\caption{Logigramme du traitement du courrier © Marie Vielmas}
+\end{figure}
+
+Analyse du processus administratif de la gestion du courrier à partir d’un cas particulier : 
+\begin{itemize}
+	\item Monsieur X écrit un courrier adressé au ministre de l’Intérieur le 20 juin 1997 concernant le suivi d’une procédure judiciaire.
+	\item Le courrier est réceptionné au bureau du cabinet du ministre le 29 juin 1997
+	\item Le courrier est transféré au service chargé de la gestion du courrier adressés par des particuliers, la section Interventions, le 30 juin 1997. Le numéro de dossier 523 est attribué au courrier.
+	\item L’agent instruit le dossier dans l’application numérique de gestion des courriers et enregistre les données relatives à l’agent instructeur, l’identité du correspondant et ses informations personnelles (nom, prénom, adresse), l’objet du courrier, le signalement et le niveau d’urgence, etc. Un numéro de dossier (520) et un numéro correspondant\footnote{On entend ici par « correspondant », la personne physique ou morale rédactrice du courrier adressé au ministre de l’Intérieur.} (596) est attribué à l’affaire instruite.
+	\item L’agent saisit dans l’application numérique les informations relatives à l’enregistrement du courrier : le numéro de dossier, le numéro de courrier (dossier 520 courrier n°1 - 520/01), la date d’enregistrement, le numéro du correspondant et le responsable administratif du dossier (donneur d’ordre).
+	\item La demande transmise par courrier est une réponse est adressée au correspondant (un accusé de réception ou bien la notification de saisine d’une administration). Un courrier de réponse est rédigé et envoyé pour signature au responsable administratif.
+	\item L’agent saisit dans l’application numérique les informations relatives au courrier de réponse envoyé au correspondant : le numéro de dossier (520), le numéro de courrier (520/01), le numéro du courrier de réponse (7672), la nature de la réponse (ex. accusé de réception), la date de mise à signature (le 15 juillet 1997),  la date d’expédition (le 15 juillet 1997), la référence du signataire, le numéro du correspondant (596).
+	\item L’affaire en question nécessite d’être attribuée au ministère de la Justice. Dans ce cas, une note de saisine est rédigée et envoyée pour signature au responsable administratif.
+	\item L’agent saisit dans l’application numérique les informations relatives à la procédure de saisine : le numéro de dossier (520) le numéro du courrier (520/01), le numéro du courrier de saisine (8982), la nature de la saisine (ex. pour attribution), la date de mise à signature (le 15 juillet 1997), la date d’expédition (le 15 juillet 1997), l’organisme saisi et son code (120 - Ministère de la Justice). 
+	\item L’administration saisie instruit la demande et rédige éventuellement une réponse qu’elle adresse au ministère de l’Intérieur.
+	\item Le ministère de l’Intérieur reçoit le courrier de réponse à la saisine.
+	\item L’agent saisit dans l’application numérique les informations relatives au courrier de réponse de la saisine : le numéro du dossier (520), le numéro du courrier, le numéro de la saisine (8983), la nature de la réponse, la date de réception (le 23 juillet 1997).
+\end{itemize}
+
+Les courriers papier comportent ainsi plusieurs informations qui constituent plusieurs champs de données au sein de la base. D'autres données, comme la date de mise en signature ou encore l’identité du donneur d’ordre, sont présentes uniquement dans la base de données apportant ainsi un complément d’information sur les étapes d’instruction et de suivi d’une affaire. La base d’indexation et de gestion peut être ainsi considérée comme le prolongement numérique des pratiques de tenue de registres de courriers, contribuant à apporter de nouvelles sources de données nativement numériques. La base d’indexation et de gestion des courriers adressés par des élus indique notamment : 
+\begin{itemize}[label=-]
+	\item la date de départ en signature
+	\item la date de départ dans les directions
+	\item la date de retour des directions chargés de l’instruction
+	\item les visas de départ en  signature
+	\item le nombre de jours entre l’expédition de l’accusé de réception et le départ de l’accusé de réception
+	\item le nombre de jours entre l’expédition de la réponse et le départ en direction
+	\item le nombre de jours entre l’expédition de la réponse et le départ en signature
+	\item etc.
+\end{itemize}
+
+Ces données indicatives permettaient notamment aux sections administratives de réaliser des statistiques sur l’état des dossiers (en cours ou traités) ou encore les délais de traitement par pôle. Des états semi-automatiques peuvent ainsi être générés par thème (dossiers, courriers, réponses, saisines).	
+
+L’étude de cette diplomatique administrative et numérique a permis la rédaction de modalités de recherche comme aide à la consultation et à la manipulation des données, qu’elles soient papier ou numériques. Ces modalités de recherche proposent un parcours de recherche type au sein des bases numériques d’indexation et de gestion de courriers, ainsi que de méthodologie de recherche pour identifier une affaire dans une base afin de trouver le dossier papier correspondant et inversement\footnote{ Pour plus de détails sur le contenu des modalités de recherche, nous renvoyons aux annexes K et L.}.
+
+L'étude de cette diplomatique administrative et numérique a permis de restituer  la logique de production des données liées au traitement du courrier au sein du ministère de l'Intérieur, condition indispensable à toute opération de reprise de données respectueuse du contexte de création des données. Ces différentes étapes de contextualisation, d'audit et d'analyse diplomatique ont permis de documenter en profondeur le corpus étudié, et permettent de formuler des choix archivistiques à travers un scénario d’archivage et  la constitution des paquets d’information destinés au versement pérenne dans le système d’archivage électronique des Archives nationales.

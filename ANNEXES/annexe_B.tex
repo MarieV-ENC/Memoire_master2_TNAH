@@ -1,0 +1,138 @@
+% !TeX root = memoire.tex
+
+%Annexe B
+
+Détail des onglets de la cartographie du Département de l'administration des données des Archives nationales. Résultat d’une migration de données du logiciel de gestion documentaire CINDOC, la signification de certains champs propres aux usages du Centre des archives contemporaines (site de Fontainebleau) reste difficile à retrouver. 
+Nous avons choisi de détailler uniquement les onglets qui concernent les versements traités dans le cadre du stage.\\
+
+\textbf{Premier onglet}
+
+\textbf{TABLEAU DE BORD} : regroupement des principales métadonnées
+\begin{itemize}
+	\item n° app : numéro de versement pour les bases - identifiant de l’époque constance
+	\item FRAN\_NP : identifiant notice producteur
+	\item N1 : service producteur de Fontainebleau (disponible dans le SIA documentaire)
+	\item Mission archives versantes ou AN
+	\item Domaine fonctionnel
+	\item Contrat d’entrée : FRAN\_CE\_0013
+	\item Intitulé
+	\item N° article
+	\item Nombre de fichier
+	\item Nombre des données : nombre d'enregistrements dans chaque fichier - nombre de lignes qui contiennent des données différentes pour une BDD par exemple (voir si concordance avec le nombre d’entrées de courriers ?)
+	\item Taille totale des fichiers de données (en octets)
+	\item Formats des fichiers : F (fichier ?), .txt, .tif, .rtf
+	\item Statut du versement : IR réalisé ou traité
+	\item Stockage : numéro de la bande LTO (parmi les 19 existantes : bandes principales + bandes de secours)
+	\item Typologie : DS (dossier structuré) ou P (photo)
+	\item D-DON : code d’enregistrement dans les bases SINDOC (base documentaire de Fontainebleau et du service Constance)
+	\item D-COD : \_
+	\item F-STRUCT : \_
+	\item Documentation
+	\item Publication IR dans le SIV 
+	\item Statut juridique : Archives publiques
+	\item Règle de communicabilité : ACC-00020
+	\item Délai associé : 50 ans 
+	\item Règle de diffusion : DIS-00011
+	\item Règle de réutilisation : REU-00004
+	\item Observations : nb d’articles présentes sur les bandes LTO et dans le SIA
+\end{itemize}
+ 
+\newpage
+\textbf{Second onglet}
+
+\textbf{APPFICH} : données référencées au moment du versement entre 1997-2007 - fiche d’application - informations de niveau haut pour un IR
+\begin{itemize}
+	\item N° appli
+	\item N1
+	\item MINISTÈRE : Intérieur
+	\item DIR : cabinet et services rattachés
+	\item D-DIR : cabinet
+	\item BUR : bureau des cabinets
+	\item NOM (ou intitulé)
+	\item N-FI-T : nombre de fichiers
+	\item OBJET (ou description)
+	\item OBJMIN : objet/description minimale
+	\item P-GEO : pays géographie ex. France
+	\item GEONAMES : lien vers notice ligne geonames
+	\item D-FI : borne chronologique de début
+	\item D-FN : borne chronologique de fin 
+	\item LIEN-APP : référence aux autres numéros d’applications (ou autres versements associés
+	\item LIEN-FD : voir base PRIAM3 (ancienne SLV à l’époque de Centre des archives contemporaines de Fontainebleau qui contenait les métadonnées de niveau haut de description archivistique)
+	\item P1 : numéro de versement actuel
+	\item D-DON : dictionnaire de données
+	\item F-STRUCT : fiche structure
+	DATE : date du versement
+\end{itemize}
+
+\newpage
+\textbf{Troisième onglet}
+
+\textbf{DCOD} : dictionnaire des codes - abréviations d’en-tête de fichiers/catégorisation\\
+
+\textbf{Quatrième onglet}
+
+\textbf{DDON} : dictionnaire des données, telle colonne correspond à tel type de donnée/information\\
+
+\textbf{Cinquième onglet}
+
+\textbf{DOC} : documentation associée au versement
+\begin{itemize}
+	\item NUM : numéro identifiant
+	\item PROV : provenance (Intérieur)
+	\item CORR : correspondant mission
+	\item APP : numéro d’app
+	\item OP : numéro fichier opérations
+	\item DOCB : description du document
+	\item NFICHDOC : nom du fichier
+	\item NFICARCH : nom de fichier
+	\item NOTE
+	\item PR1 : exemple 20050016 ART.6
+\end{itemize}
+
+\newpage
+\textbf{Sixième onglet}
+
+\textbf{FICFICH} : fiche-fichiers et format de versement. Métadonnées de chaque fichier du versement (données collectées au moment du versement).
+
+\begin{itemize}
+	\item Numéro d’application
+	\item Nom de l’application (NOMAP)
+	\item Nom du fichier versé (N-FICHV) ex. CHB1.TXT.1997-0 
+	\item Nom du fichier archivé (N-FICHA) ex. 2201\_20050016\_001\_CHB1.TXT.1997-0  (nomination normée : id, versement, n° article, nom du fichier, extension, date)
+	\item Nom en clair du fichier (NCLAIR) : informations de description du fichier
+	\item Année du fichier (ANNEE-FD)
+	\item REFD : identifiant technique unique pour chaque fichier
+	\item N° de versement et article
+	\item Format (FORMENRD)
+	\item Longueur d’enregistrement (LG-ENRD) : longueur maximum des champs par ligne
+	\item Nombre d’enregistrements (NB-ENRD) : taille de la ligne la plus longue ou le plus grand nombre de colonnes possible par ligne
+	\item Nombre d’octets (NB-OCTSD)
+	\item Ancienne référence de FICFICH avant migration N 2010 : ancien numéro de référence avant celui de REFD
+	\item Ordinateur utilisé à l’archivage (N-ORDID)
+	\item Système d’exploitation utilisé à l’archivage (N-SYSTED)
+	\item Support de référence de la cassette LTOIV d’archivage (LTOIVA) : référence de la bande LTO originale
+	\item Support de référence de la cassette LTOIV de sécurité (LTOIVB) : référence de la bande LTO de sécurité
+	\item Nom du support d’archivage (DLTA)
+	\item Date d’archivage (DLTAD)
+	\item Nom du support de sécurité (DLTB)
+	\item Date d’archivage VDAT de sécurité (VDATD) 
+	\item Nom du support VDAT de sécurité (VDAT)
+	\item Date d’archivage VDAT de sécurité (VDATD)
+	\item Nom du support d’archivage (SDLTA)
+	\item Date d’archivage (SDLTAD)
+	\item Nom du support de sécurité (SDLTB)
+	\item Date d’archivage de sécurité (SDLTBD)
+\end{itemize}
+
+
+\textbf{Septième onglet}
+
+\textbf{FICSTRUC} : informations sur l’organisation des fichiers (par exemple les différents champs présents dans chaque fichier et leur signification) - à quoi correspond chaque type de données dans la base.\\
+
+\textbf{Huitième onglet}
+
+\textbf{FTIMSON} : archives images et sonores\\
+
+\textbf{Neuvième onglet}
+
+\textbf{OP} : fichier des opérations

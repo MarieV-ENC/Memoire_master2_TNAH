@@ -1,0 +1,137 @@
+% !TeX root = memoire.tex
+
+%Annexe K
+
+\begin{center}
+	\textbf{Base d’indexation et de gestion des courriers de particuliers adressés au ministre de l’Intérieur : application Interventions (1997-2005)}
+\end{center}
+
+\begin{center}
+	Modalités de recherche
+\end{center}
+
+\textbf{Introduction}
+
+La base se décompose en cinq fichiers respectant les cinq thèmes du menu général de l’application : dossier, courriers, réponses, saisines, réponses aux saisines. Ces fichiers constituent plusieurs tables de données thématiques reliées entre elles par plusieurs clés primaires et clés étrangères. Ces liens sont définis dans la modélisation fournie. Seul le champ « NFDossier » est présent dans l’ensemble des fichiers et permet de passer d’une table à une autre. Un dossier peut faire référence à plusieurs courriers, voire plusieurs réponses. Un premier fichier, « table\_dossier », concerne les informations relatives à l’indexation du dossier, à l’agent rédacteur chargé de la réponse et des informations concernant le correspondant qui a rédigé le ou les courriers. Les second et troisième fichiers, « table\_courriers » et table « table\_reponses\_courriers », traitent conjointement du suivi du courrier : le premier pour les informations d’enregistrement du courrier (papier) et l'action entreprise par le responsable du courrier au cabinet (donneur d’ordre), l’autre pour les informations concernant les réponses aux courriers et les informations sur les signataires. Les quatrième et cinquième fichiers, « table\_saisines » et « table\_reponses\_saisines », traitent des saisines et des réponses aux saisines : l’un concerne la gestion des émissions de saisines vers les services internes ou externes du ministère, tandis que l’autre correspond aux réponses aux saisines adressés par les services saisis. À partir de ces données il est possible de connaître et de suivre le traitement administratif d’un courrier adressé par un particulier au ministre de l’Intérieur.\\
+
+\textbf{Ouvrir les fichiers de la base de données}
+
+Les fichiers d’origine sont de formats .txt, ils s’ouvriront automatiquement dans des logiciels de traitement de texte.
+
+%Image 1
+\begin{figure}[H]
+	\centering
+	\adjustbox{max width=\textwidth}{\includegraphics{/home/vielmas/Desktop/MEMOIRE_LATEX/ANNEXES/IMAGES_ANNEXES/Modalite_recherce_particuliers/recherche_1}}
+\end{figure}
+
+Pour ouvrir la base dans une forme tabulaire, ouvrir LibreOffice Calc puis dans le menu Fichier > ouvrir > sélectionner le fichier ciblé.
+
+%Image 2
+\begin{figure}[H]
+	\centering
+	\adjustbox{max width=\textwidth}{\includegraphics{/home/vielmas/Desktop/MEMOIRE_LATEX/ANNEXES/IMAGES_ANNEXES/Modalite_recherce_particuliers/recherche_2}}
+\end{figure}
+
+Il est possible que le jeu de caractère sélectionné soit automatiquement UTF-8 (norme d’encodage internationale actuelle). Sélectionnez  le jeu de caractère : Europe occidentale (ISO-8859-1) ; et en option de séparateur : tabulation, pour que les données s’affichent en colonnes et avec le moins d’erreurs d’encodage possible.
+
+%Image 3
+\begin{figure}[H]
+	\centering
+	\adjustbox{max width=\textwidth}{\includegraphics{/home/vielmas/Desktop/MEMOIRE_LATEX/ANNEXES/IMAGES_ANNEXES/Modalite_recherce_particuliers/recherche_3}}
+\end{figure}
+
+%Image 4
+\begin{figure}[H]
+	\centering
+	\adjustbox{max width=\textwidth}{\includegraphics{/home/vielmas/Desktop/MEMOIRE_LATEX/ANNEXES/IMAGES_ANNEXES/Modalite_recherce_particuliers/recherche_4}}
+\end{figure}
+
+\newpage
+\textbf{Rechercher dans la base}
+
+\textbf{Parcours de recherche par clés d’entrée}
+
+Afin d’effectuer des recherches efficaces dans l’ensemble de la base, il est conseillé d’activer l’option « filtre » sur l’entête des colonnes.
+
+%Image 4
+\begin{figure}[H]
+	\centering
+	\adjustbox{max width=\textwidth}{\includegraphics{/home/vielmas/Desktop/MEMOIRE_LATEX/ANNEXES/IMAGES_ANNEXES/Modalite_recherce_particuliers/recherche_5}}
+\end{figure}
+
+\begin{itemize}
+	\item Étape 1 : ouvrir la table « dossiers » et rechercher l’affaire par le nom ou le prénom du correspondant (champs « Nom » et « Prénom », colonnes Q et S) ou bien par numéro de dossier (champs « NFDossier » ou « NumDossier », colonnes A et B), pour obtenir les données relatives à l’enregistrement du dossier (ou affaire). Assurez-vous de relever les deux références de dossier (« NFDossier » ou « NumDossier »). 
+	Dans la table « dossiers » j’accède aux informations relatives à l’indexation du dossier, à l’agent rédacteur chargé de la réponse et des informations concernant la mise en cause mais aussi au correspondant qui a rédigé le ou les courriers.
+	Pour connaître la signification des champs, je me réfère à la fiche de structure des données disponible dans les informations de représentation du versement.
+	
+	\item Étape 2 : ouvrir la table « courriers » et rechercher la référence « NFDossier » pour obtenir les données relatives au courrier reçu par le bureau du cabinet ministériel. Chaque courrier est désigné par une numérotation spécifique : « NFCourrier » et « NumCourrier ». Une affaire peur être associée à plusieurs courriers (notamment dans le cas de relances pour un même dossier : les courriers sont alors numérotés NumCourrier/01 pour le premier courrier, NumCourrier/02 pour le second de réponse, etc.).
+	Dans la table « courriers » j’accède aux informations d’enregistrement du courrier (papier) et l’action entreprise par le responsable du courrier (donneur d’ordre).
+	Pour connaître la signification des champs, je me réfère à la fiche de structure des données disponible dans les informations de représentation du versement.
+	
+	\item Étape 3  : ouvrir la table « réponses courriers » et rechercher la référence « NFDossier », « NFCourrier » ou « NumCourrier » pour obtenir les données relatives à la ou les réponses apportées. Il est possible qu’il n’y ait pas de réponse associée.
+	Dans la table « réponses courriers » j’accède aux informations concernant les réponses aux courriers et les informations sur les signataires.
+	Pour connaître la signification des champs, je me réfère à la fiche de structure des données disponible dans les informations de représentation du versement.
+	
+	\item Étape 4 : ouvrir la table « saisines » et  rechercher la référence « NFDossier », «NumDossier », « NFCourrier » ou « NumCourrier » pour obtenir les données relatives aux procédures de saisines de services administratifs internes ou externes au ministère de l’Intérieur. Il est possible qu’il n’y ait pas de saisine pour une affaire donnée ou bien au contraire plusieurs saisines pour un même dossier. Chaque courrier de saisine a un numéro spécifique : « NFSaisine ».
+	Dans la table « saisines » j’accède aux informations relatives à la gestion des émissions de saisines vers les services internes ou externes du ministère. En plus des informations sur la nature de la saisine, on y trouve l’ensemble des services à qui elles ont été adressées.
+	Pour connaître la signification des champs, je me réfère à la fiche de structure des données disponible dans les informations de représentation du versement.
+	
+	\item Étape 5 : ouvrir la table « réponses saisines » et recherche la référence « NFDossier », « NumDossier », « NFCourrier » ou « NFSaisine » pour obtenir les données relatives aux réponses obtenues dans le cadre de saisines.	
+	Dans la table « réponses saisines » j’accède aux informations relatives aux réponses aux saisines adressées aux différents services.
+	Pour connaître la signification des champs, je me réfère à la fiche de structure des données disponible dans les informations de représentation du versement.
+\end{itemize}
+
+\textit{*Nota} : certains enregistrements relatifs au ministère de Jean-Pierre Chevènement présentent une grande pauvreté d’information voire des incohérences dans les données. Ceci est dû au fait que le programme d’indexation et de gestion de courrier a été mis en place en cours de l’année 1997 et que toutes les informations n’ont pas été ressaisies à l’époque ou au contraire saisies par les secrétaires avec des erreurs de saisie. De même la hiérarchisation et l’organisation de certains champs n’étaient pas encore bien définies dans les premiers temps d’utilisation de l’outil. Ainsi un dossier peut avoir fait l’objet de réponses mais les données relatives à ces réponses peuvent ne pas avoir été ressaisies.\\
+
+\textit{**Nota} : La saisie pratiquée par les différentes secrétaires comporte parfois pour des raisons de présentation des caractères de « tabulation » voir de « saut de paragraphe ». Après extraction, ces caractères provoquent la création d’enregistrements supplémentaires. Il est donc nécessaire de pratiquer une analyse et de remettre les informations au bon emplacement. Un contrôle visuel réciproque avec le logiciel d’origine a confirmé la justesse de l’opération.\\
+
+\textbf{Parcours de recherche thématique}
+
+Il est possible de mener des recherches thématiques dans la base de données à partir des index fournis en documentation archivistique ainsi que dans les informations de représentation du versement.
+
+L’index « mots clés » fait référence aux champs NFMotclé et LibMotclé (colonnes J et K) qui se situent dans le fichier « dossiers ». Les mots clés permettent de regrouper par thème les courriers. La table est classée par ordre alphabétique sur le « Mot clé développé ».
+
+L’index « objets » fait référence aux champs NFObjet et LibObjet (colonnes L et M) qui se situent dans le fichier « dossiers ». La table est classée par ordre alphabétique sur le champ « Objet ». Les codes dont l’objet débute par ZZ proviennent d’une ancienne application qui avait été partiellement réintégrée (ces codes concernent spécifiquement les fichiers qui concernent le ministre Jean-Pierre Chevènement). 
+
+L’index « donneurs d’ordre » fait référence au champ « DonneurOrdre »(colonne H) qui se situe dans le fichier « courriers ».
+
+L’index « signataires » fait référence aux champs NFSignataire et Nom, Prénom, Genre, Formule (colonnes H, I, J, K, L) qui se situent dans le fichier numéro « reponses courriers ». L’index est classé par ordre alphabétique sur le champ « Nom ». 
+
+L’index « services » fait référence aux champs NFService et Service et Organisme (colonnes J, K, et L) qui se situent dans le fichier numéro « saisines ». L’index est classé par ordre alphabétique sur le champ « Nom du service développé ».
+
+L’index « membres cabinet » fait référence aux membres du cabinet ministériel pouvant être cités en tant que donneurs d’ordre ou bien comme signataires. Cette liste a été établie par la Mission des Archives nationales auprès du ministère de l’Intérieur.
+
+\newpage
+\textbf{Parcours de recherche du corpus papier}
+
+La base d’indexation et de gestion des courriers de particuliers peut être associée à plusieurs fonds documentaires de courriers papiers conservés aux Archives nationales.
+
+Il s’agit des versements : 
+\begin{itemize}[label=-]
+	\item 20060264/1 - 20060264/13 :  courriers de particuliers adressés à Jean-Pierre Chevènement, ministre de l’intérieur (1997-2000)
+	\item 20060280/1 - 20060280/24 : courriers de particuliers adressés à Nicolas sarkozy, ministre de l’intérieur (2002-2004)
+	\item 20060281/1 - 20060281/11 : courriers de particuliers adressés à Dominique de Villepin, ministre de l’intérieur (2004-2005)
+	\item 20210517/1 - 20210517/35 : courriers de particuliers adressés à Nicolas Sarkozy, ministre de l’intérieur (2006-2007) - absence de base de données électronique associée;
+\end{itemize}
+
+Ces versements ont fait l’objet d’un échantillonnage sur la base de la conservation d’un carton sur 10. Ainsi il est possible que des dossiers référencés dans la base ne soient plus conservés sous leur format papier.
+Pour savoir si une affaire référencée dans la base correspond à un dossier papier conservé aux Archives nationales, il faut relever le « NumDossier » (colonne B de la table « dossiers »)  correspondant à l’affaire ciblée et vérifier dans les instruments de recherches des Archives nationales si ce numéro est présent dans le répertoire numérique du versement concerné. Les inventaires des versements sont disponibles au téléchargement en salle de lecture virtuelle, accessible en ligne.\\
+
+
+\textbf{Identifier une affaire depuis un dossier papier et trouver sa correspondance dans la base}
+
+À partir d’un dossier papier, il faut identifier le numéro indiqué sur la chemise. Ce numéro correspond à la donnée « NumCourrier » (colonne B de la table « dossiers ») à partir de laquelle il est possible de retrouver l’enregistrement dans la base de données.
+
+%Image dossier
+\begin{figure}[htbp]
+	\centering
+	\adjustbox{max width=\textwidth}{\includegraphics{/home/vielmas/Desktop/MEMOIRE_LATEX/ANNEXES/IMAGES_ANNEXES/Modalite_recherce_particuliers/recherche_6}}
+\end{figure}
+
+De la même manière, d'autres champs de la base comme le nom, le prénom du correspondant, la date du courrier ou encore sa date d’enregistrement dans la base de données  sont également présents dans les divers documents qui constituent le dossier.
+
+%Image courrier
+\begin{figure}[htbp]
+	\centering
+	\adjustbox{max width=\textwidth}{\includegraphics{/home/vielmas/Desktop/MEMOIRE_LATEX/ANNEXES/IMAGES_ANNEXES/Modalite_recherce_particuliers/recherche_7}}
+\end{figure}

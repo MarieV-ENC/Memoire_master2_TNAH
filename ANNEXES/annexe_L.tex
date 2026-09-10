@@ -1,0 +1,116 @@
+% !TeX root = memoire.tex
+
+%Annexe L
+
+\begin{center}
+	\textbf{Base d’indexation et de gestion des courriers d’élus et parlementaires adressés au ministre de l’Intérieur (2002-2007)}
+\end{center}
+
+\begin{center}
+	Modalités de recherche
+\end{center}
+
+\textbf{Introduction}
+
+L’application de gestion et d’indexation des courriers d’élus et parlementaires, ainsi que l’application « Documind » contenant la numérisation et l’OCR des courriers, ont été mises en production au moins depuis 2002. La documentation fournie ne nous permet pas de reconstituer avec certitude l’historique d’utilisation technique et administrative de ces applications. L’application Documind semble avoir été utilisée spécifiquement à partir de 2006 pour l'exercice ministériel de Nicolas Sarkozy et François Baroin. Les courriers qu’elle contient constituent un témoin de l’évolution et de l’adaptation des nouvelles technologies au service de la dématérialisation numérique des administrations ministérielles. 
+
+La correspondance des élus et parlementaires adressée au ministre de l’Intérieur est réceptionnée par le bureau du cabinet du ministre puis enregistrée par la section « courrier parlementaire » de ce même bureau dans l’application métier. Ceci explique les différentes mentions d’enregistrement observables sur les courriers papiers correspondants.
+
+La version archivée des  bases de gestion et d’indexation des courriers d’élus et parlementaires se compose de trois fichiers de données. Un premier fichier, intitulé « Enregistrement\_co
+urriers\_2002-2007 » servant à l’indexation et au suivi de gestion des courriers sur la période 2002-2007 et deux fichiers, « Indexation\_numerisations\_OCR\_2006-2007 » et « Indexation\_numerisations
+\_OCR\_2007 » qui correspondent aux tables d’indexation des numérisations et océrisations des dossiers. Le numéro de courrier est la clé qui permet de relier les deux types de tables. À partir de ces données il est possible de connaître et de suivre le traitement administratif d’un courrier adressé par un élu auprès du ministre de l’Intérieur de manière hybride en se basant à la fois sur la base d'indexation numérique et sur les scans des courriers papier.\\
+
+\textbf{Ouvrir les fichiers de la base de données}
+
+Les fichiers d’origine sont de formats .txt, ils s’ouvriront automatiquement dans des logiciels de traitement de texte.
+
+%Image 1
+\begin{figure}[H]
+	\centering
+	\adjustbox{max width=\textwidth}{\includegraphics{/home/vielmas/Desktop/MEMOIRE_LATEX/ANNEXES/IMAGES_ANNEXES/Modalite_recherche_elus/recherche_elu_1}}
+\end{figure}
+
+\newpage
+Pour ouvrir la base dans une forme tabulaire, ouvrir LibreOffice Calc puis dans le menu Fichier > ouvrir > sélectionner le fichier ciblé.
+
+%Image 2
+\begin{figure}[H]
+	\centering
+	\adjustbox{max width=\textwidth}{\includegraphics{/home/vielmas/Desktop/MEMOIRE_LATEX/ANNEXES/IMAGES_ANNEXES/Modalite_recherche_elus/recherche_elu_2}}
+\end{figure}
+
+Il est possible que le jeu de caractère sélectionné soit automatiquement UTF-8 (norme d’encodage internationale actuelle). Sélectionnez  le jeu de caractère : Europe occidentale (ISO-8859-1) ; et en option de séparateur : tabulation, pour que les données s’affichent en colonnes et avec le moins d’erreurs d’encodage possible.
+
+%Image 3
+\begin{figure}[H]
+	\centering
+	\adjustbox{max width=\textwidth}{\includegraphics{/home/vielmas/Desktop/MEMOIRE_LATEX/ANNEXES/IMAGES_ANNEXES/Modalite_recherche_elus/recherche_elu_3}}
+\end{figure}
+%Image 4
+\begin{figure}[H]
+	\centering
+	\adjustbox{max width=\textwidth}{\includegraphics{/home/vielmas/Desktop/MEMOIRE_LATEX/ANNEXES/IMAGES_ANNEXES/Modalite_recherche_elus/recherche_elu_4}}
+\end{figure}
+
+\textbf{Rechercher dans la base}
+\textbf{Parcours de recherche par clés d’entrée}
+
+Afin d’effectuer des recherches efficaces dans l’ensemble de la base, il est conseillé d’activer l’option « filtre » sur l’entête des colonnes.
+
+%Image 5
+\begin{figure}[H]
+	\centering
+	\adjustbox{max width=\textwidth}{\includegraphics{/home/vielmas/Desktop/MEMOIRE_LATEX/ANNEXES/IMAGES_ANNEXES/Modalite_recherche_elus/recherche_elu_5}}
+\end{figure}
+
+Ouvrir le fichier « Enregistrement courriers 2002-2007 » et rechercher l’affaire par le nom ou le rénom de l’élu ou le parlementaire correspondant (champs « ELU\_NOM » et « ELU\_PRENOM », colonnes G et H) ou par numéro du courrier dans la base (champs « NUMERO » colonne D) ou par le champs « CLE\_NUMERO » colonne AY.
+
+Dans la table « Enregistrement courriers 2002-2007 » j’accède aux informations relatives à l’indexation des courriers adressés par des élus ou parlementaires au ministre de l’Intérieur et aux informations concernant la mise en cause et le correspondant qui a rédigé le ou les courriers.
+
+Pour connaître la signification des champs, je me réfère à la fiche de structure des données disponible dans les informations de représentation du versement.
+
+Pour savoir si le dossier ciblé a une correspondance dans les tables de numérisations et OCR, ouvrir les tables « Indexation numérisations OCR 2006-2007 » et « Indexation numérisations OCR 2007 » et rechercher par numéro de courriers, seul élément de lien avec la table de gestion et indexation des courriers. S’il existe une correspondante, vous trouverez en colonne 1 la référence et nommage du fichier OCR (.RTF) et en colonne 2 celle du fichier numérisé (.TIF). Les fichiers correspondants sont ensuite à rechercher dans les dossiers « Numérisations » et « OCR » du versement, classés par ministres, années et par mois.\\
+
+\textbf{Parcours de recherche thématique}
+
+Il est possible de mener des recherches thématiques dans la base de données à partir des index fournis dans les informations de représentation du versement.
+
+Face au manque de documentation, ces index ont été réalisés dans le cadre de l’opération de reprise de données menée en 2026 à partir d’un logiciel de gestion de base de données permettant l’extraction de données par requêtes SQL.
+
+L’index « élus » fait référence aux champs ELU\_NOM, ELU\_PRENOM qui se situent dans le fichier « Enregistrement courriers 2002-2007 ». Elle référence l’ensemble des valeurs référencées dans la base pour ces champs et constitue une aide à la recherche dans la base.
+
+L’index « signataires » fait référence au champ SIGNATAIRE qui se situe dans  le fichier  « Enregistrement courriers 2002-2007 ». Elle référence l’ensemble  des valeurs référencées dans la base pour ce champ. Point d’attention : pour une recherche concernant le ministre Nicolas Sarkozy, plusieurs référencement ou orthographes  existent comme : Nicolas SARKOZ, Nicolas SARKOZYLANG, Nicolas SARKOZYROUBAUD, etc.
+
+L’index des « partis politiques » fait référence au champ PROVENANCE qui se situe dans le fichier  « Enregistrement courriers 2002-2007 ». Elle référence l’ensemble des valeurs référencées dans la base pour ce champ. Le développement des abréviations est le résultat d’une action de reprise de données. Il s’agit de proposer un développement des abréviations des valeurs présentes dans la base.
+
+\newpage
+\textbf{Parcours de recherche du corpus papier}
+
+La base d’indexation et de gestion des courriers d’élus et parlementaires peut être associée au fonds documentaire des courriers papiers conservés aux Archives nationales.
+Il s’agit du versement : versement 20160658/1 - 20160658/24 : courriers d'élus adressés à Nicolas Sarkozy et François Baroin, ministres de l'intérieur (2006-2007).
+
+Ce versement a fait l’objet d’un échantillonnage sur la base de la conservation d’un carton sur 10. Ainsi il est possible que des dossiers référencés dans la base ne soient plus conservés sous leur format papier.
+Pour savoir si une affaire référencée dans la base correspond à un dossier papier conservé aux Archives nationales, il faut relever la « CLE\_NUMERO » (colonne AY de la table « enregistrement courriers 2002-2007»)  correspondant à l’affaire ciblée et vérifier dans les instruments de recherches des Archives nationales si ce numéro est présent dans le répertoire numérique du versement concerné. Les inventaires des versements sont disponibles au téléchargement en salle de lecture virtuelle, accessible en ligne.
+
+\textbf{Identifier une affaire depuis un dossier papier et trouver sa correspondance dans la base}
+
+À partir d’un dossier papier, il faut identifier le numéro indiqué sur la chemise. Ce numéro correspond à la donnée « CLE\_NUMERO » (colonne AY de la table « enregistrement courriers 2002-2007 ») à partir de laquelle il est possible de retrouver l’enregistrement dans la base de données.
+
+%Image 6
+\begin{figure}[htbp]
+	\centering
+	\adjustbox{max width=\textwidth}{\includegraphics{/home/vielmas/Desktop/MEMOIRE_LATEX/ANNEXES/IMAGES_ANNEXES/Modalite_recherche_elus/recherche_elu_6}}
+\end{figure}
+
+De la même manière, d'autres champs de la base comme le nom, le prénom du correspondant, la date du courrier ou encore sa date d’enregistrement dans la base de données  sont également présents dans les divers documents qui constituent le dossier.
+
+%Image 7
+\begin{figure}[H]
+	\centering
+	\adjustbox{max width=\textwidth}{\includegraphics{/home/vielmas/Desktop/MEMOIRE_LATEX/ANNEXES/IMAGES_ANNEXES/Modalite_recherche_elus/recherche_elu_7}}
+\end{figure}
+%Image 8
+\begin{figure}[H]
+	\centering
+	\adjustbox{max width=\textwidth}{\includegraphics{/home/vielmas/Desktop/MEMOIRE_LATEX/ANNEXES/IMAGES_ANNEXES/Modalite_recherche_elus/recherche_elu_8}}
+\end{figure}

@@ -1,0 +1,89 @@
+% !TeX root = memoire.tex
+
+%Partie 1 chapitre 3
+%\part{Les Archives nationales et l’archivage numérique : une institution entre ruptures et continuités}
+%\chapter{Système d'archivage électronique et reprise de données}
+
+Ce troisième chapitre présente le système d'archivage électronique actuellement en vigueur aux Archives nationales, VITAM, héritier des expérimentations informatiques du Centre des archives contemporaines qui projetait le développement d’un outil informatique qui faciliterait l’archivage de fonds et la gestion documentaire numérique. Il présente également le chantier de reprise de données mené dans le cadre de la transition technologique des anciens systèmes d’informations de Fontainebleau vers le SIA Vitam. Il s’agit ainsi de mieux définir le cadre du chantier dans lequel s’inscrit notre étude de cas, pour en comprendre les modalités et les étapes successives, et surtout les raisons pour lesquelles notre corpus nécessite reprise de données manuelle.
+
+\newpage
+\section{Présentation du SAE VITAM}
+
+%Image logo VITAM
+\begin{figure}[H]
+	\centering
+	\adjustbox{max width=0.7\textwidth}{\includegraphics{/home/vielmas/Desktop/MEMOIRE_LATEX/PARTIE_1/IMAGES_PARTIE1/Images_chapitre3/logo_VITAM.png}}
+	\caption{Logo VITAM}
+\end{figure}
+
+VITAM (Valeurs immatérielles transmises aux archives pour mémoire) est un projet interministériel mutualisé entre les ministères de la Culture, des Affaires étrangères et de la Défense pour élaborer un socle logiciel back office de système d'information archivistique pour répondre au défi de l’archivage numérique.
+
+Ce projet est l’héritier de plusieurs expérimentations comme une première application de conservation et de stockage des archives nativement numériques sous le programme CONSTANCE ou encore le projet PILAE (Pilote d’archivage électronique) en 2006-2008, plateforme qui permettait  aux missions auprès des ministères de faire parvenir aux Archives nationales les documents électroniques issus de l’informatique professionnelle ou bureautique pour conservation définitive en garantissant l’authenticité et la fiabilité des données versées. 
+
+Le programme VITAM est officiellement lancé en 2013 et a pour objectif de développer un système d’archivage électronique compatible avec le système d’information archivistique des trois ministères porteurs du projet (Saphir pour les Affaires étrangères, Adamant pour la culture, ArchiPel pour la défense). L’objectif est également de proposer un système d’archivage numérique compatible avec l’OAIS (Open Archival Information System) publiée en 2002, ainsi qu’avec la norme de référence NF Z 42-013 sur les exigences fonctionnelles, organisationnelles et de sécurité pour la conception et l’exploitation d’un SAE\footnote{La norme NF Z 42-013 a initialement été publiée par l’AFNOR en 1999 puis révisée en 2009 et 2020.}. VITAM apporte également des fonctionnalités pour répondre aux préconisations et exigences du SEDA (Standard d’échange des données pour l’archivage).
+
+La solution logicielle de versement, de stockage et d’archivage de fichiers numériques entre en production en 2018 et devient officiellement le système d’archivage électronique des Archives nationales.
+
+\newpage
+Le back-office développé par VITAM propose ainsi différentes fonctionnalités spécialisées dans : 
+\begin{itemize}[label=-]
+	\item la prise en charge de paquets d’information (SIP) générés par des applications externes qui permettent de faire des versements ou de consulter des archives (dépôt de fichiers zip avec un manifeste), incluant des phases de vérifications et de contrôle des formats, des empreintes binaires ou encore la conformité des balises SEDA ;  
+	\item l’administration fonctionnelle ;
+	\item la gestion des données, en permettant l’accès et la recherche de métadonnées dans l’ensemble de l’arborescence des fichiers ;
+	\item l’export d’une arborescence de versement sous forme de CSV ;
+	\item la création et la gestion des demandes de communications administratives ;
+	\item la pérennisation ;
+	\item la gestion des archives existantes ;
+	\item la visualisation de certains formats d’archives directement dans l’outil ;
+	\item l’administration technique.
+\end{itemize}
+La solution logiciel Vitam est aujourd’hui l’outil le plus utilisé dans le cadre d’archives publiques ou privées\footnote{Pour plus d’informations sur le programme VITAM, voir la page dédiée :\url{https://www.programmevitam.fr/pages/presentation/}}.
+
+Au 31 décembre 2025, 135,7 téraoctets d’archives numériques et audiovisuelles sont conservés aux Archives nationales, dont 10 téraoctets sont conservés dans l’instance du SIA numérique de Vitam 
+
+Le SIA numérique des Archives nationales est complété en 2020 par un prototype IHM de diffusion qui a pour objectif de publier des archives numériques devenues librement communicables.
+
+%Image IHM démo
+\begin{figure}[H]
+	\centering
+	\adjustbox{max width=0.7\textwidth}{\includegraphics{/home/vielmas/Desktop/MEMOIRE_LATEX/PARTIE_1/IMAGES_PARTIE1/Images_chapitre3/IHM_demo.png}}
+	\caption{Aperçu de l'IHM démo des Archives nationales}
+\end{figure}
+
+La mise en place d’un nouveau système d'archivage électronique aux Archives nationales a nécessité la migration de l'ensemble des données conservées à l’époque de Constance : c'est l'objet du chantier de reprise de données présenté ci-après.
+
+\newpage
+\section{Le chantier de reprise de données}
+
+La mise en place du système d’archivage électronique VITAM constitue une rupture technologique qui nécessite la migration en masse des données conservées selon la méthodologie du Centre des archives contemporaines de Fontainebleau, et qui implique un travail de fonds important à travers un vaste chantier de reprise des données.
+
+La reprise de données (RDD) peut-être définie, d’un point de vue archivistique, comme un ensemble d’opérations qui vise à garantir que des données et des métadonnées préalablement conservées selon une méthodologie ancienne (ici CONSTANCE) demeurent intègres, authentiques, lisibles et intelligibles sur le long terme, notamment dans le cadre de la mise en place d’un système d’archivage électronique.
+
+La notion même de « reprise de données », telle qu’employée aux Archives nationales, est peu documentée dans la littérature archivistique française. Elle se rapproche toutefois de la notion de « migration numérique » développée par la norme OAIS. La migration numérique y est en effet définie comme « le transfert d’information numérique au sein d’un OAIS dans une optique de pérennisation\footnote{Voir les sections 4 sur les modèles d’information et la section 5 sur les perspectives de la pérennisation dans la norme OAIS, pages 4-1 et 5-1.} ». Ceci implique le développement de modèles d’empaquetage des données et métadonnées ainsi que de plans de migration qui garantissent l'intégrité du contenu informationnel, accompagnés d’une stratégie et de normes de pérennisation.
+Le projet ADAMANT aux Archives nationales a lancé, dès 2015, des réflexions de migrations et de reprise de données. Il s’agit tout d’abord d’extraire les données numériques précédemment conservées sur bandes LTO, normaliser les données et métadonnées et former des paquets d’informations conformes au SEDA puis de les intégrer dans le système d’archivage électronique VITAM.
+Un premier chantier est mené à partir de 2017 pour extraire les données numériques des bandes LTO et organiser leur transfert vers le serveur des Archives nationales. Il s’agit par la même occasion de réaliser une cartographie qui rassemble des métadonnées descriptives des versements conservées sur CINDOC (outil de gestion documentaire utilisé depuis les années 2000). Un chantier de numérisation est également conduit de 2018 à 2019 sur l’ensemble de la documentation archivistique produite au moment des versements initiaux. Ces étapes montrent dors et déjà les ressources éparses à mobiliser pour reconstituer des ensembles cohérents de données et métadonnées.
+
+Les migrations de données vers le SIA numériques ont par la suite été envisagées par typologie de documents électroniques. Un travail d’analyse et de catégorisation des versements électroniques antérieurs à 2018 avec pour objectif de constituer des prototypes de profils et paquets d’information (SIP) automatisables à partir de leurs caractéristiques communes. Ce travail a dénombré un total de 562 versements à reprendre comprenant des données structurées (enquêtes statistiques et données relationnelles), de la bureautique et des messageries, des archives photographiques (reportages photographiques de la Présidence de la République et des Premiers ministres) et des archives audiovisuelles (archives audiovisuelles de la Justice, reportages vidéos de la Présidence de la République et des Premiers ministres). Certains versements ont été partiellement traités selon la méthodologie Constance (par exemple les reportages photographiques de la Présidence et des Premiers ministres), d’autres ne l’ont pas été  comme les messageries électroniques, la bureautique et certaines enquêtes statistiques restées lacunaires.
+
+%Graphique catégorie des versements à reprendre
+\begin{figure}[H]
+	\centering
+	\begin{tikzpicture}
+		\pie[radius=3, text=legend, sum=562]{27/Archives audiovisuelles, 23/Archives photographiques, 60/Messageries, 236/Enquêtes statistiques, 79/Bases de données, 137/Bureautique}
+	\end{tikzpicture}
+	\caption{Catégories des versements à reprendre (2021)}
+\end{figure}
+
+Les Archives nationales choisissent de traiter en priorité les premiers versements historiques de données structurées réalisées par  l’INSEE ou encore l’INED entre 1983 et 2012 (ce qui équivaut à un ensemble de 198 versements pour un total de 151 enquêtes). Ces données statistiques forment une catégorie d’archives homogènes parmi les données structurées conservées aux Archives nationales, traitées uniformément selon la méthodologie Constance. Ces enquêtes ont ainsi fait l’objet de trois campagnes de transfert vers le SIA numérique dont une réalisée en septembre 2021 impliquant le transfert de 42 paquets de données et métadonnées d’enquêtes produites par l’INSEE, l’INED, le ministère des Transports et de l’Agriculture\footcite[Pour plus d’informations sur les modalités de migration des enquêtes statistiques de l’INSEE, voir][]{fenech2021}. Lors de la clôture de ce premier chantier en 2022, un total de 149 enquêtes ont été transférées vers le SIA numérique équivalant à 291 gigaoctets de données.
+
+%Image Enquête statistique de l’INSEE
+\begin{figure}[H]
+	\centering
+	\adjustbox{max width=0.7\textwidth}{\includegraphics{/home/vielmas/Desktop/MEMOIRE_LATEX/PARTIE_1/IMAGES_PARTIE1/Images_chapitre3/enquete_INSEE.png}}
+	\caption{Enquête statistique de l'INSEE}
+\end{figure}
+
+Certains versements très hétérogènes et parfois sans métadonnées ne peuvent s’intégrer à des ensembles suffisamment homogènes pour permettre le développement d’un traitement semi-automatique de leurs données et doivent faire l’objet d’une analyse, de traitements scientifiques et techniques particuliers par le biais d’une reprise manuelle. Dans le cas des enquêtes statistiques, le traitement et l’archivage de certaines enquêtes sur la période 2005-2010 n’a pas été achevé ou appliqué conformément à la méthodologie Constance. Ainsi ces enquêtes ne pouvaient pas être exploitables en l’état, ni être reprises en respectant le modèle d’archivage défini pour l’ensemble  des données statistiques. Elles ont donc fait  l’objet d’un traitement archivistique manuel préalable à leur versement dans le SIA numérique.
+
+D’autres ensembles de données structurées posent également question : le cas des fichiers de bases de données relationnelles (c'est-à -dire dont les fichiers entretiennent des relations entre eux). Leur documentation associée  et leurs informations de représentation et leur intelligibilité sont parfois plus complexes. Chaque base de données doit faire l’objet d’une analyse particulière pour en garantir la lisibilité et l’intelligibilité des informations préalablement à leur versement pérenne dans le SIA numérique. Le cas particulier des bases d’indexation et de gestion des courriers à l’échelle d’un ministère (dans le cadre de ce mémoire, le ministère de l’Intérieur) illustre ces particularités de traitement scientifique et archivistique. C'est à partir de cette étude de cas que la seconde partie de ce travail interroge plus largement les enjeux de patrimonialisation propres à l'archivage des bases de données.
+

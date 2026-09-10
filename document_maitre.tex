@@ -1,0 +1,570 @@
+%Document vide aux normes de l'École nationale des Chartes
+%crée par J.B. Camps
+%Dernières modifications E. Rouquette (03/2026)
+
+%%%%%%%%%%%%%%%%%%%%%% PRÉAMBULE
+
+
+%%%%%%%%%%%%%% partie obligatoire du préambule
+\documentclass[12pt,twoside]{book}
+\usepackage{fontspec}
+\usepackage{xunicode}
+\usepackage{polyglossia}
+\setmainlanguage{french}%indiquer la langue principale du document
+%\setotherlanguage{} %indiquer les autres langues utilisée
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% PACKAGES UTILISÉS
+
+\usepackage{csquotes} % les guillemets français
+\usepackage{lettrine} %faire une lettrine (pas obligatoire)
+
+\usepackage[style=enc,sorting=nyt,maxbibnames=10]{biblatex}%charger le style de l'EnC (téléchargeable ici https://ctan.org/pkg/biblatex-enc)
+\addbibresource{BIBLIOGRAPHIE/bibliographie.bib} %le fichier bibliograhique. Exemple de chemin à partir du dossier où se trouve le document maître:Exemple ./dossierA/fichier.bib
+%\defbibheading{}{\subsection*{}} Si l'on veut changer le titre de la/les bibliographie(s)
+
+
+%%%Faire un ou plusieurs index
+
+%\usepackage{imakeidx} %pour faire un ou plusieurs index
+%\makeindex %commande pour générer l'index
+
+%RAJOUTEZ ICI VOS PACKAGES
+
+\usepackage{enumitem}
+\usepackage{array} %contrôle largeur, permettre le retour à la ligne automatique dans un tableau
+\usepackage{tabularx}%Gestion de la taille des colonnes par rapport à la largeur du texte
+
+\usepackage{listings}%insertion de code SQL + shell
+\usepackage{xcolor} % pour les couleurs
+
+% Configuration de la coloration syntaxique pour le SQL
+\lstdefinestyle{sqlstyle}{
+	language=SQL,
+	basicstyle=\ttfamily\small,
+	keywordstyle=\color{blue}\bfseries,
+	stringstyle=\color{red},
+	commentstyle=\color{gray}\itshape,
+	numbers=left,
+	numberstyle=\tiny\color{gray},
+	numbersep=8pt,
+	frame=single,
+	breaklines=true,
+	showstringspaces=false,
+	tabsize=2,
+	backgroundcolor=\color{gray!5}
+}
+\lstset{style=sqlstyle}
+
+%Configuration de la coloration syntaxique pour le shell
+\lstdefinestyle{shellstyle}{
+	basicstyle=\ttfamily\small,
+	breaklines=true,
+	columns=fullflexible,
+	showstringspaces=false,
+	frame=single,
+	backgroundcolor=\color{gray!5},
+	keywordstyle=\color{black},
+}
+
+%Gestion des images
+\usepackage{graphicx}
+\usepackage{adjustbox}
+\usepackage{float}
+
+%Graphiques
+\usepackage{tikz}%graphique en secteurs
+\usepackage{pgf-pie}
+
+\usepackage{pgfplots}%graphique en batons
+\pgfplotsset{compat=1.18}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% CONFIGURATION DE MISE EN PAGE
+
+%%%%%% Les compteurs (sections, subsections, etc)
+
+
+%%%%%% Les compteurs (sections, subsections, etc)
+\renewcommand{\thesection}{\Roman{section}.}%On ne fait apparaître que le numéro de la section
+\renewcommand{\thesubsection}{\arabic{subsection}.}%subsection en chiffres arabes
+\renewcommand{\thesubsubsection}{\alph{subsubsection}.}%subsubsection en lettres minuscules
+%Si l'on veut faire apparaître les subsubsection dans le table des matières (à commenter sinon)
+\setcounter{tocdepth}{3}
+\setcounter{secnumdepth}{3}  % La subsubsection (profondeur=3 dans la table des matières) apparait numérotée dans la TdM
+
+
+
+%%%%%  Configurer le document selon les normes de l'école
+
+\usepackage[margin=2.5cm]{geometry} %marges
+\usepackage{setspace} % espacement qui permet ensuite de définir un interligne
+\onehalfspacing % interligne de 1.5
+\setlength\parindent{1cm} % indentation des paragraphes à 1 cm
+
+
+%%%%% Mise en forme des headers (haut de page)
+
+\usepackage{fancyhdr} %package utilisé pour modifier les headers
+\pagestyle{fancy} %utiliser ses propres choix de mise en page et non ceux par défaut du package
+
+\fancyhf{} % on vide TOUS les champs d'en-tête et de pied de page existants
+
+% En-têtes : titre du chapitre sur les pages paires (verso), titre de la section sur les pages impaires (recto)
+\fancyhead[LE]{\small\textit{\leftmark}}   % Left, page paire : le chapitre
+\fancyhead[RO]{\small\textit{\rightmark}}  % Right, page impaire : la section
+
+% Numéros de page (C pour au centre)
+\fancyfoot[C]{\thepage}
+
+\setlength\headheight{16pt}%la hauteur des headers
+
+%%la façon dont les sections apparaissent dans les en-tête:
+
+\renewcommand{\sectionmark}[1]{\markright{\small\textit{\thesection~\  #1}}}%Faire apparaître dans les headers les sections en  petit et en italiques
+%\renewcommand{\sectionmark}[1]{}%Commenter la lign précédetne et mettre celle-ci pour ne pas avoir le titre des sections dans le header
+
+%% réglages propres à frontmatter
+
+\appto\frontmatter{\pagestyle{fancy}%
+	\renewcommand{\chaptermark}[1]{\markboth{\small\textit{#1}}{}}% ne pas faire apparaître de <<numéro>> de chapitre dans les chapitres non numérotés (front: l'introduction, els remerciement, etc)
+}
+
+%% réglages propres à mainmatter
+
+\appto\mainmatter{
+\renewcommand{\chaptermark}[1]{\markboth{\small\chaptername~\thechapter~--\ \textit{#1}}{}}%faire apparaître dans les headers les sections en  petit et en italiques
+%\renewcommand{\chaptermark}[1]{}%Commenter la ligne précédente et mettre celle-ci pour ne pas avoir le titre des chapitres  dans le header
+}
+
+%% réglages propres aux annexes
+
+\appto\appendix{
+	\renewcommand{\chaptermark}[1]{\markboth{\small~Annexe \thechapter~--\ \textit{#1}}{}}%faire apparaître dans les headers le nom des annexes
+	%\renewcommand{\chaptermark}[1]{}%Commenter la ligne précédente et mettre celle-ci pour ne pas avoir le titre des chapitres  dans le header
+}
+
+
+
+
+%indiquer des règles d'hyphénation pour des mots précis si besoin
+%\begin{hyphenrules}{french}
+%	\hyphenation{}
+%\end{hyphenrules}
+
+
+%%%%%%% Package hyperref
+
+% A mettre après les autres appels de packages car redéfinit certaines commandes).
+
+\usepackage[colorlinks=false, breaklinks=true, pdfusetitle, pdfsubject ={Mémoire TNAH}, pdfkeywords={les mots-clés}]{hyperref} %
+\usepackage[numbered]{bookmark}%va avec hyperref; marche mieux pour les signets. l'option numbered: les signets dans le pdf sont numérotés
+
+% Compléter pdfsubjet et pdfkeywords
+%Explication des options de hyperref (modifiables)
+% hyperindex=false
+% colorlinks=false: pour que le cadre des liens n'apparaisse pas à l'impression
+% breaklinks permet d'avoir des liens allant sur pusieurs lignes
+%pdfusetitle: utiliser \author et \title pour produire le nom et le titre du pdf
+
+
+%avec overleaf, utiliser :
+%\usepackage[xetex]{hyperref}
+%\hypersetup{
+	%	pdfauthor = {Prénom Nom},
+	%	pdftitle = {titre},
+	%	pdfsubject = {sujet},
+	%	pdfkeywords = {premier mot-clé} {deuxième mot-clé} {troisième mot-clé} {etc}
+	%}
+
+
+
+%%%%%%%%%%%%%%%%%%%% Package glossaries
+
+%Exception: il faut le charger APRÈS hyperref
+\usepackage[toc=true]{glossaries}
+\makeglossaries
+\loadglsentries{BIBLIOGRAPHIE/liste_acronymes.tex}
+%avec TexStudio: F9 pour compiler le glossaire (s'il y a aussi un index)
+
+%mettre les entrées du glossaire ici ou les mettre dans un fichier à part que l'on appelle ici par \loadglsentries{nom_du_fichier.tex}
+
+%Structure d'une entrée de glossaire
+%\newglossaryentry{}{%
+%	name={},%
+%	description={}
+%}
+
+
+
+%%%%%%%%%%%%%%%%%% DÉFINITION DES COMMANDES ET ENVIRONNMENTS
+
+% Commande \cote : met en forme uniformément les cotes d'archives
+\newcommand{\cote}[1]{\texttt{#1}}
+
+
+
+
+
+ %%%%%%%%%%%%%% INFORMATIONS POUR LA PAGE DE TITRE
+ 
+\author{Marie \textsc{Vielmas} - M2 TNAH}
+\title{Enjeux et pratiques de la reprise de données aux Archives nationales de France - étude de cas}
+
+%%%%%%%%%%%%%%%%%%%%%% DOCUMENT
+\begin{document}
+	\begin{titlepage}
+		\begin{center}
+			
+			\bigskip
+			
+			\begin{large}				
+				ÉCOLE NATIONALE DES CHARTES\\
+				UNIVERSITÉ PARIS, SCIENCES \& LETTRES
+			\end{large}
+			\begin{center}\rule{2cm}{0.02cm}\end{center}
+			
+			\bigskip
+			\bigskip
+			\bigskip
+			\begin{Large}
+				\textbf{Marie Vielmas}\\
+			\end{Large}
+		%selon le cas
+			\begin{normalsize}
+				\textit{diplômée de master \enquote{Histoire, Civilisations, Patrimoine}}
+			\end{normalsize}
+			
+			\bigskip
+			\bigskip
+			\bigskip
+			
+			\begin{Huge}
+				\textbf{Enjeux et pratique de la reprise de données aux Archives nationales de France}\\
+			\end{Huge}
+			\bigskip
+			\bigskip
+			\begin{LARGE}
+				\textbf{Étude de cas}\\
+			\end{LARGE}
+			
+			\bigskip
+			\bigskip
+			\bigskip
+			\begin{large}
+				Sous la direction de \textbf{Emmanuelle Bermès}
+			\end{large}
+			\vfill
+			
+			\begin{large}
+				Mémoire 
+				pour le diplôme de master \\
+				\enquote{Technologies numériques appliquées à l'histoire} \\
+				\bigskip
+				2026
+			\end{large}
+			
+		\end{center}
+	\end{titlepage}
+
+	\thispagestyle{empty}	
+	\cleardoublepage
+	
+\frontmatter
+
+	\chapter{Résumé}
+\medskip
+	Ce mémoire s’inscrit dans le cadre d’un stage de fin d’études effectué aux Archives nationales au cours duquel a été menée une mission de reprise de données sur des bases d’indexation et de gestion de courriers adressés au ministre de l’Intérieur entre 1997 et 2007. Cette étude de cas interroge la manière dont la reprise de données de versements numériques anciens révèle une tension entre les méthodologies d’archivage ancienne et présentes, et sur l’apport de la reprise de données en termes de connaissance archivistique, en questionnant plus largement les pratiques et le positionnement des Archives nationales face à une dynamique de changement en termes d’archivage électronique à des fins patrimoniales.\\
+	
+	Une première partie retrace le cadre institutionnel de cette réflexion, depuis les origines de l’archivage électronique et la méthodologie CONSTANCE jusqu’au système d’archivage numérique VITAM actuellement utilisé aux Archives nationales. Une seconde partie approfondit les enjeux méthodologiques et théoriques propres à l’archivage patrimonial des bases de données relationnelles, en s’appuyant sur l’étude de cas : contextualisation documentaire, audit de structure et de qualité des données, diplomatique numérique ; jusqu’à la constitution de paquets d’information (SIP) en perspective d’un versement pérenne et définitif dans le système d’archivage électronique de l’institution. 
+	\\
+	
+	\textbf{Mots-clés:} archives nationales ; administration de la donnée ; archives numériques ; archivage électronique ; reprise de données ; système d’archivage électronique (SAE) ; système d’information et d’archivage (SIA); pérennisation ; submission information package (SIP) ; bases de données ; VITAM ; CONSTANCE\\
+	
+	
+	\textbf{Informations bibliographiques:} Marie Vielmas, \textit{Enjeux et pratique de la reprise de données aux Archives nationales de France. Étude de cas}, mémoire de master \enquote{Technologies numériques appliquées à l'histoire}, dir. [Emmanuelle Bermès], École nationale des chartes, 2026.
+	
+	
+		\newpage{\pagestyle{empty}\cleardoublepage}
+	
+	\chapter{Remerciements}
+	
+\lettrine{J}e souhaite tout d’abord remercier ma directrice de mémoire, Emmanuelle Bermès, responsable pédagogique du master TNAH à l'École nationale des chartes, pour son encadrement attentif et sa bienveillance tout au long de ce travail et plus largement au cours de mon parcours académique.\\
+
+Je souhaite également exprimer ma gratitude à mes encadrants de stage, Noé Huet, responsable de la pérennisation et de l’accès aux archives numériques et Julie Faget, cheffe du pôle Intérieur aux Archives nationales de France. Je les remercie chaleureusement pour leur engagement et leur accompagnement tout au long de ce stage ainsi que pour la confiance qu’ils m’ont accordée pour mener à bien ce projet de reprise de données et de versement numérique.\\
+
+Je souhaite également remercier l’ensemble des membres du département de l’administration des données (DAD, site de Paris) et du département de la justice et de l’intérieur (DJI, site de Pierrefitte-sur-Seine), respectivement dirigés par les cheffes de département Christèle Tabusse et Violaine Challéat-Fonck. Je les remercie pour leur accueil, leur disponibilité et pour leur soutien dans le cadre de mes missions. Je remercie particulièrement ici : Alix Charpentier, responsable d’archivage numérique, Jeanine Gaillard, responsable de l’administration des référentiels, Julien Fenech, chef de projet sur la reprise des métadonnées numériques et Sandrine Heiser, cheffe de projet et product owner pour l’accès sécurisé à distance aux Archives nationales, pour nos nombreuses discussions très riches et passionnées. Je remercie également d'autres collègues du DAD : Deborah Tregouët, Sarah Ambec, Maxime Balaudé-André, Alexandre Bartz, Jonga Dequeant, Benjamin Prunevielle,et Gaël Donneger pour leur accueil, leur soutien, leur bienveillance à mon égard.\\
+
+Je souhaite remercier plus particulièrement Sylvie le Goëdec, chargée d’études documentaires à la Bibliothèque des Archives nationales, pour son aide précieuse dans la recherche de ressources documentaires et bibliographiques de premier ordre sur l’historique des services des Archives nationales. Je profite également de cette occasion pour remercier Thierry Claerr, directeur de la bibliothèque pour son enthousiasme et pour la qualité de la visite de son service qu’il m’a accordée.\\
+
+Je souhaite également remercier vivement l’ensemble des professionnels qui ont accepté de me rencontrer, d’échanger et de partager leur expérience dans le domaine de l’archivage des bases de données contribuant ainsi à un enrichissement certain de mes perspectives de réflexion. Je remercie ici Gautier Poupeau, sous-directeur Confiance, Infrastructure, données de la direction du numérique des ministères sociaux, ainsi que Marion Ville du programme VITAM.\\
+
+Je remercie enfin l’ensemble de mes camarades de promotion du master TNAH pour ces deux dernières années d’apprentissage, d’entraide, de partage et de camaraderie. Je n’aurais pu espérer un meilleur parcours à vos côtés. Je remercie particulièrement Florian Martin, Jules Musquin et Arthur Douilly pour leur aide et leur bienveillance. Je remercie également Bénédicte Tuza (promotion 2025), Amélie Dogan (promotion 2025) et Léticia Mvogo (promotion 2026) pour le partage de leurs travaux de première année sur des thématiques de recherche proches.\\
+
+J’adresse une note particulière à Joséphine Maire qui a été une camarade sincère et loyale, dont le soutien et l’amitié durant ce parcours m’ont été  précieux. À notre belle amitié.\\
+
+Enfin, je remercie les membres de ma famille pour leur soutien constant et leurs encouragements. Merci de croire en moi et d’avoir toujours été à mes côtés. Sans vous, rien ne serait possible.
+
+	\newpage{\pagestyle{empty}\cleardoublepage}
+\glsaddall
+\printglossary[title={Liste des acronymes}]
+
+	\newpage{\pagestyle{empty}\cleardoublepage}
+	
+%%%%%%%%%%%% \bibliographie ici (normes de l'EnC)
+\chapter{Bibliographie}
+
+\nocite{*}
+
+%Ouvrages et articles publiés
+%Thématique 1
+\markboth{Bibliographie}{Généralités}
+\printbibliography[keyword=generalites, title={Généralités}, heading=subbibliography]
+
+\newpage
+%Thématique 2
+\markboth{Bibliographie}{Archives numériques}
+\printbibliography[keyword=archives_numeriques, title={Archives numériques}, heading=subbibliography]
+
+\newpage
+%Thématique 3
+\markboth{Bibliographie}{Centre des archives contemporaines -- Fontainebleau}
+\printbibliography[keyword=cac_fontainebleau, title={Centre des archives contemporaines -- Fontainebleau}, heading=subbibliography]
+
+%Thématique 4
+\markboth{Bibliographie}{Data Bases, Big Data et records management}
+\printbibliography[keyword=databases, title={Data Bases, Big Data et records management}, heading=subbibliography]
+
+%Sources internes
+\newpage
+\markboth{Bibliographie}{Sources internes}
+\printbibliography[keyword=sources_internes, title={Sources internes (Archives nationales de France)}, heading=subbibliography]
+
+\printbibliography[keyword=dad_generalites, heading=subbibliography, title={DAD -- Généralités}]
+\printbibliography[keyword=dad_entrees_numeriques, heading=subbibliography, title={DAD -- Entrées numériques aux Archives nationales}]
+\printbibliography[keyword=dad_constance, heading=subbibliography, title={DAD -- Constance}]
+\newpage
+\printbibliography[keyword=dad_cartographie, heading=subbibliography, title={DAD -- Cartographie}]
+\printbibliography[keyword=dad_reprise_donnees, heading=subbibliography, title={DAD -- Reprise de données}]
+\printbibliography[keyword=dad_donnees_structurees, heading=subbibliography, title={DAD -- Données structurées}]
+\printbibliography[keyword=dad_format_siard, heading=subbibliography, title={DAD -- Format SIARD}]
+\printbibliography[keyword=dad_resip, heading=subbibliography, title={DAD -- ReSIP}]
+\printbibliography[keyword=dad_sip, heading=subbibliography, title={DAD -- SIP}]
+
+\markboth{Bibliographie}{Département justice et intérieur}
+\printbibliography[keyword=dji, heading=subbibliography, title={Département justice et intérieur (DJI)}]
+
+\markboth{Bibliographie}{Sémaphore}
+\printbibliography[keyword=semaphore_mcc, heading=subbibliography, title={Sémaphore (ministère de la Culture)}]
+
+	
+\chapter{Introduction}	
+Depuis plusieurs décennies, nous assistons à la transformation numérique des administrations centrales de l’État français et la production en masse de données et de documentations nativement électroniques. Le Cadre stratégique commun de modernisation des archives (2020-2024)\footnote{Pour plus d’informations sur le cadre stratégique commun de modernisation des archives (2020-2024), voir les publications officielles consultables en ligne :	\url{https://www.info.gouv.fr/organisation/delegue-et-comite-interministeriel-aux-archives-de-france/cadre-strategique-commun-de-modernisation-des-archives-3042}} avait pour objectif de promouvoir le déploiement de l’archivage électronique sur la base du programme interministériel VITAM (2015-2019), solution logicielle d’archivage développée par les ministères de la Culture, des Armées, de l’Europe et des Affaires étrangères. La stratégie interministérielle des archives 2025-2029 fait de l’archivage numérique un axe prioritaire et un enjeu stratégique de la politique publique française en encourageant la collecte des archives dans un « contexte de mutation ». Cet enjeu s’inscrit de manière plus large dans un débat de souveraineté numérique de l’État français où la maîtrise de la production, de la conservation et de la communicabilité de données publiques devient un enjeu technique, juridique et politique.\\
+
+Les Archives nationales, service à compétence nationale du ministère de la Culture et de la Communication,  conservent et communiquent  les archives des organes centraux de l’État et de ses opérateurs, les archives des notaires parisiens ainsi que des archives privées d’intérêt national. Acteur majeur au sein du réseau archivistique français, elles jouent un rôle moteur en termes de mise en œuvre des politiques et des orientations nationales de modernisation de l’archivage, notamment dans le cadre de sa stratégie patrimoniale 2026-2030 en cours d’élaboration qui devrait inclure un axe de valorisation des fonds numériques conservés aux Archives nationales. Dans ce contexte, mon stage de fin d’étude de master 2 TNAH, d’une durée de quatre mois [01 avril 2026 - 31 juillet 2026], mené en cotutelle entre le Département de l’Administration des données (DAD) de la direction du numérique et de la conservation (DINUC) et le Département justice et intérieur (DJI) de la direction des fonds, portait sur une mission de reprise de données de versements numériques anciens en vue de leur intégration dans le système d’archivage électronique (SAE) de l’institution. Cette double tutelle reflète la transversalité de la mission qui m’a été confiée, à l’intersection d’enjeux de gestion et de traitement de données numériques (DAD) et des enjeux archivistiques et de valorisation scientifique (DJI).\\
+
+La reprise de données concerne plusieurs versements numériques correspondant à un corpus de courriers adressés au ministre de l’Intérieur, par des particuliers ou des élus, sur une période chronologique allant de 1997 à 2007. En vue de leur intégration dans le SAE des Archives nationales, il a fallu mener plusieurs étapes comme la contextualisation des versements, l’analyse de la structure et de la qualité des données, la construction d’une réflexion sur le scénario d’archivage électronique à envisager ainsi que sur les enjeux de pérennisation des formats et de valorisation scientifique des données, enfin la constitution des paquets de métadonnées en vue de leur versement définitif dans le SIA numérique.
+
+Les livrables attendus au terme de ce stage étaient les suivants : un audit d’analyse des données sources, une procédure documentaire et méthodologique sur le travail de reprise de données, la proposition et la réalisation d’un scénario d’archivage, ainsi que les paquets d’information de métadonnées (SIP) dans le cadre du versement. S’ajoutent à cela la production de modélisations de bases de données, la réalisation d’un logigramme dans le cadre de l’analyse de processus documentaires et administratifs des versements, enfin, une proposition de script python facilitant l’analyse et la vérification du contenu d’un versement.\\
+
+La mission confiée s’est révélée source de questionnements au-delà de son cadre strictement technique. Le corpus de versements numériques concerné a été archivé selon les logiques et méthodologies de CONSTANCE et constitue ainsi un témoin d’un contexte de production et d’un archivage plus ancien antérieur à la formalisation des standards appliqués à l’archivage électronique actuel. Le programme CONSTANCE (COnservation et STockage des Archives Nouvelles Constituées par l’Électronique) est un projet pionnier mené aux Archives nationales de France (site de Fontainebleau) au cours des années 1980. Il visait à garantir la pérennité, l’intégrité et l’accès à long terme des premières données informatiques et statistiques de l’État. Cette approche a posé les bases de la gestion des archives nativement numériques en France et préfiguré les principes des normes internationales actuelles d'archivage électronique. L’intégration de ce corpus dans un système d’archivage numérique qui répond aux exigences de normalisation archivistique actuelles pour garantir la pérennité, l’interopérabilité et l’exploitabilité à long terme des données archivées questionne sur les continuités et ruptures entre plusieurs méthodologies. Dans le cadre d’une reprise de données, que faut-il documenter ? Que faut-il reconstruire ? Que faut-il interpréter ? Comment rendre intelligibles les données archivées ?
+
+\pagebreak
+Cette tension entre méthodologies, passées et présentes, interroge sur l’apport de la reprise de données anciennes en termes de connaissance archivistique et questionne plus largement sur les pratiques et le positionnement des Archives nationales face à une dynamique du changement en termes d’archivage électronique de bases de données.
+
+Cette problématique s’inscrit dans un champ de réflexion en sciences de l’information et en archivistique numérique qui est amené à prendre de plus en plus d’ampleur dans les années à venir. Le modèle conceptuel de référence pour l’archivage électronique demeure le modèle OAIS (Open Archival Information System) qui structure la méthodologie contemporaine autour des enjeux de collecte, conservation, gestion et communicabilité des données.
+
+Ce cadrage théorique se heurte toutefois aux manques de la littérature académique consacrée spécifiquement à l’archivage des bases de données en contexte patrimonial. La notion même de reprise de données ne fait l’objet d’aucune définition académique et/ou intellectuelle officielle. Le terme est employé en contexte professionnel aux Archives nationales sans que les contours conceptuels et les éléments méthodologiques soient véritablement définis. Il est par ailleurs possible d’observer des tentatives de rapprochement avec des concepts liés à la gestion de données numériques dans le secteur entrepreneurial privé : data, big data, data lake, data warehouse, etc. Des concepts qui se réfèrent à des méthodologies de gestion et de réutilisation de données qu’il reste complexe d’appliquer dans un contexte de conservation patrimoniale.
+Ces limites conceptuelles entraînent également un défaut de consensus pratique : les approches et méthodologies en termes d’archivage de bases de données numériques varient selon les acteurs et les visées des organismes concernés, sans qu’aucune approche commune ne soit partagée en dehors de l’archivage dit « classique » hérité de CONSTANCE. Des préoccupations issues de la diplomatique numérique, notamment sur les thématiques de l'authenticité et de l'intégrité des documents électroniques, viennent également enrichir le débat actuel. Comment gérer ce qui relève respectivement de la data et du record (selon la conceptualisation anglo-saxonne) ? Comment garantir l’authenticité et l’intégrité de la donnée malgré un changement d'environnement technique et l’adaptabilité des formats ?
+
+L’hybridité du vocabulaire et des méthodes employées complexifie l’étude de ces questions au croisement d’une science archivistique classique et d’une archivistique numérique qui reste à définir dans les années à venir. Ce mémoire ambitionne de donner un aperçu des principales approches envisagées à l’heure actuelle, à la lumière de l’étude de cas réalisée aux Archives nationales de France.\\
+
+\pagebreak
+Pour répondre à cette réflexion, ce mémoire s’organise en deux parties qui reflètent une approche technique de la mission réalisée, en parallèle d’une réflexion plus large sur l’archivage des bases de données numériques en contexte patrimonial.
+
+La première partie, « Les Archives nationales et l’archivage numérique : une institution entre rupture et continuités », vise à situer le cadre institutionnel et opérationnel de la mission réalisée au cours de ce stage. Un premier chapitre présente les Archives nationales et ses missions, en incluant une présentation des deux départements co-encadrants du stage  (DAD et DJI) en explicitant leur engagement respectif en termes de numérique. Un second chapitre porte sur l’archivage électronique tel qu’il est pratiqué aux Archives nationales, en revenant sur le rôle historique du Centre des archives contemporaines de Fontainebleau et sur la méthodologie CONSTANCE qui contribuent encore à structurer les pratiques de l’institution. Un troisième chapitre évoque enfin le système d'archivage électronique (SAE) actuellement déployé, VITAM, en interrogeant la transition technologique depuis CONSTANCE et en introduisant l’historique du chantier de reprise de données qui constitue le cœur de la mission.
+
+La seconde partie, « Archives numériques et bases de données, quelle patrimonialisation ? », développe la réflexion autour de l’archivage des bases de données en contexte patrimonial et les différentes méthodologies envisagées. Un quatrième chapitre rappelle les enjeux de la dématérialisation administrative, à travers le cas spécifique des bases de gestion de courriers, avec une présentation du corpus étudié dans le cadre de la mission.  Un cinquième chapitre détaille la méthodologie mise en œuvre dans le cadre de l’opération de reprise de données : documentation et contextualisation archivistique, audit de structure et de qualité des données, analyse diplomatique du corpus, modélisations, etc. Enfin, un sixième chapitre restitue la procédure d’archivage mise en oeuvre dans le cadre de la mission de reprise de données en explicitant le scénario d’archivage retenu jusqu’à la constitution des paquets d’information (SIP) à verser dans le système d’archivage électronique de l’institution.
+
+\newpage{\pagestyle{empty}\cleardoublepage}
+
+%%%%%%%%%%%%%%%%%Le corps du mémoire
+	\mainmatter
+%Trier par dossiers si besoin (front, main,annexes,), se créer un docuemnt .tex par structure (section ou chapter selon la taille et la pertinence) Exemple de chemin à partir du dossier où se trouve le document maître: ./dossierA/fichier.tex
+
+	\part{Les Archives nationales et l’archivage numérique : une institution entre ruptures et continuités}
+
+Depuis les années 1960, la production croissante de données informatiques  au sein des administrations centrales de l’État a progressivement transformé la typologie des documents produits à conserver. Cette évolution place les Archives nationales face à un double enjeu : poursuivre leur mission historique de collecte, de conservation et de communication des archives publiques de l’État, tout en adaptant en profondeur leurs méthodes et leurs outils à la spécificité des archives nativement numériques. Ce mémoire tente de mettre en évidence cette tension entre une continuité de ces principes archivistiques et une rupture matérielle liée au numérique, à la lumière de l’étude de cas de reprise de données de bases d’indexation et de gestion de courriers ministériels. Cette première partie se propose de retracer la trajectoire historique et institutionnelle des Archives nationales vers l’archivage électronique par l’adaptation de ces méthodologies.\\ 
+
+Un premier chapitre présente les Archives nationales, leur positionnement au sein du réseau archivistique français, ainsi que les deux services encadrant de cette mission — la Direction des fonds et le Département de l'administration des données —, en présentant la mission elle-même, le corpus concerné, les objectifs visés et le positionnement de cette étude de cas au sein d'un chantier de reprise de données plus large.\\
+
+Un deuxième chapitre revient sur l'histoire de l'archivage électronique aux Archives nationales, depuis les premières expérimentations menées au Centre des archives contemporaines de Fontainebleau jusqu'à la méthodologie CONSTANCE — méthodologie qui a servi au traitement et l’archivage des bases structurées de notre étude de cas.\\
+
+Un troisième chapitre, enfin, présente le système d'archivage électronique actuellement en vigueur aux Archives nationales, VITAM, ainsi que le chantier de reprise de données que cette rupture technologique a provoqué par la migration en masse des versements électroniques réalisés à l’époque de CONSTANCE. Il s’agit de préciser les modalités selon lesquelles notre étude de cas s’inscrit dans ce chantier de reprise de données et comment illustre-t-elle les modalités de production des versement et l’évolution des modalités de conservation électroniques selon les exigences techniques et normatives d’un système d’archivage électronique.
+
+\chapter{Les Archives nationales, contexte institutionnel}
+%\input{exemple_section1.tex} %Input: importer un fichier
+
+\input{PARTIE_1/Partie1_chapitre1.tex}
+
+%etc
+%Ou bien: ne pas mettre chapter, et importer le chapitre complet:
+%\input{mon_chapitre_1.tex}
+%\input{mon_chapitre_2.tex}	
+%etc
+	
+\chapter{L’archivage électronique aux Archives nationales : définition, cadre et panorama}
+%\input{exemple_section1.tex} %Input: importer un fichier
+	
+\input{PARTIE_1/Partie1_chapitre2.tex}
+%etc
+%Ou bien: ne pas mettre chapter, et importer le chapitre complet:
+%\input{mon_chapitre_1.tex}
+%\input{mon_chapitre_2.tex}	
+%etc
+
+\chapter{Système d’archivage électronique et reprise de données}
+%\input{exemple_section1.tex} %Input: importer un fichier
+
+\input{PARTIE_1/Partie1_chapitre3.tex}
+%etc
+%Ou bien: ne pas mettre chapter, et importer le chapitre complet:
+%\input{mon_chapitre_1.tex}
+%\input{mon_chapitre_2.tex}	
+%etc
+
+
+	\part{Archives numériques et bases de données, quelle patrimonialisation ?}
+	
+Après avoir défini le cadre institutionnel et méthodologique de la mission de reprise de données confiée dans le cadre de ce stage, cette seconde partie se propose d'en approfondir la dimension proprement scientifique et technique, en interrogeant plus largement les enjeux de patrimonialisation propres à l'archivage des bases de données numériques en contexte patrimonial. Il s'agit une nouvelle fois d'illustrer une tension entre logiques de production héritées et exigences techniques d'un système d'archivage normé à partir du cas particulier des bases d'indexation et de gestion des courriers adressés au ministre de l'Intérieur entre 1997 et 2007.\\
+
+Un quatrième chapitre replace notre étude de cas dans un contexte plus large d’informatisation des administrations centrales françaises, avant d'en présenter les modalités concrètes et de proposer une réflexion générale sur les stratégies d'archivage des bases de données en contexte patrimonial.\\
+
+Un cinquième chapitre détaille la méthodologie de reprise de données mise en œuvre au cours du stage pour traiter cette typologie documentaire en plusieurs étapes : contextualisation, audit de structure et de qualité des données, diplomatique numérique. Chaque étape permet d'illustrer, à l'échelle d'un cas précis, la tension mise en avant dans le cadre de ce travail.\\
+
+Un sixième et dernier chapitre restitue enfin la procédure d'archivage élaborée à l'issue de ce travail, depuis le scénario retenu jusqu'à la constitution des paquets d'information versés dans le système d'archivage électronique des Archives nationales — aboutissement concret de la démarche engagée dans le cadre de la problématique de ce mémoire.
+
+\chapter{Les enjeux de l’informatisation des administrations centrales}
+%\input{exemple_section1.tex} %Input: importer un fichier
+
+\input{PARTIE_2/Partie2_chapitre1.tex}
+%etc
+%Ou bien: ne pas mettre chapter, et importer le chapitre complet:
+%\input{mon_chapitre_1.tex}
+%\input{mon_chapitre_2.tex}	
+%etc
+
+\chapter{Méthodologie de la reprise des données}
+%\input{exemple_section1.tex} %Input: importer un fichier
+	
+\input{PARTIE_2/Partie2_chapitre2.tex}
+%etc
+%Ou bien: ne pas mettre chapter, et importer le chapitre complet:
+%\input{mon_chapitre_1.tex}
+%\input{mon_chapitre_2.tex}	
+%etc
+
+\chapter{Procédure d’archivage}
+%\input{exemple_section1.tex} %Input: importer un fichier
+
+\input{PARTIE_2/Partie2_chapitre3.tex}
+%etc
+%Ou bien: ne pas mettre chapter, et importer le chapitre complet:
+%\input{mon_chapitre_1.tex}
+%\input{mon_chapitre_2.tex}	
+%etc
+	
+	
+	\chapter*{Conclusion}
+	\addcontentsline{toc}{chapter}{Conclusion}
+	
+Pour conclure, nous avons  exploré la thématique de l’archivage des bases de données en contexte patrimonial à partir d’une mission de reprise de données confiée dans le cadre d’un stage de fin d’études mené aux Archives nationales de France, en cotutelle entre le Département de l’administration des données et le Département Justice et Intérieur.
+
+Notre réflexion s’est organisée autour des tensions entre les méthodologies d’archivage ancienne et présentes et sur l’apport de la reprise de données en termes de connaissance archivistique, en questionnant plus largement les pratiques et le positionnement des Archives nationales face à une dynamique de changement en termes d’archivage électronique à des fins patrimoniales.\\
+
+Nous avons tout d’abord situer le cadre institutionnel dans lequel s'inscrit notre réflexion afin de mettre en évidence l’historique de l’engagement des Archives nationales dans le domaine de l’archivage électronique, depuis les premières réflexions du Centre des archives contemporaines de Fontainebleau et la mise en place de la méthodologie CONSTANCE dans les années 1970-1980. Cet historique a permis d’étudier une transition vers un système d’archivage électronique actuel dans la continuité d’une logique archivistique ancienne tout en apportant de nouveaux éléments de réflexions méthodologiques, notamment dans le cadre du vaste chantier de reprise de données entrepris aux Archives nationales. Nous avons également démontré comment la mission de reprise de données permet d’illustrer des modalités de coopération entre plusieurs services des Archives nationales dans le cadre du traitement de corpus nativement numériques.\\
+
+Nous nous sommes ensuite attachés à approfondir, à partir de l'étude de cas des bases d’indexation et de gestion des courriers adressés au ministre de l’Intérieur entre 1997 et 2007, les enjeux propres à l’archivage des bases de données structurées et relationnelles. Cette étude de cas a permis de mettre en évidence une pluralité de stratégies envisageables. La méthodologie choisie pour notre étude de cas - contextualisation documentaire, audit de structure et de qualité des données, analyse diplomatique, constitution des paquets d’information de métadonnées - a permis de mesurer les spécificités de l’archivage électronique de bases de données entre une hétérogénéité des pratiques, les enjeux d’encodage et de format,  une documentation parfois lacunaire. Cette étude de cas a ainsi révélé une tension entre des logiques de productions et de conservation héritées d’une méthodologie ancienne face aux enjeux de normalisation et d’interopérabilité d’un système d’archivage électronique actuel.\\
+
+Sur un plan académique, ce mémoire apporte une contribution à une thématique encore peu explorée par des travaux spécifiques. La littérature académique ou professionnelle sur l’archivage des bases de données reste rare, davantage en ce qui concerne la notion même de reprise de données qui ne bénéficie pas encore définition stricto sensu dans le domaine archivistique. Ce travail propose ainsi une réflexion autour de ces éléments à la lumière d’une étude de cas concrète à partir du corpus illustratif de bases de données issues d’une production administrative. Avec ce retour d’expérience et une mise en perspective de ce type de versement, ce travail constitue, à son échelle, à un approche méthodologique pour de futurs travaux de recherche ou de reprise données sur des catégories d’archives électroniques similaires.
+
+
+\newpage{\pagestyle{empty}\cleardoublepage}
+	
+
+
+
+
+
+
+%%%%%%%%%%%%%%%%%%
+
+\appendix %Des appendices: tables figures, etc
+
+\chapter[Annexe A]{Le centre des Archives contemporaines (CAC) - échantillon photographique}
+
+\input{ANNEXES/annexe_A.tex}
+
+\chapter[Annexe B]{Cartographie du DAD}
+
+\input{ANNEXES/annexe_B.tex}
+
+\chapter[Annexe C]{Base d'indexation et de gestion des courriers adressés par des particuliers}
+
+\input{ANNEXES/annexe_C.tex}
+
+\chapter[Annexe D]{Base d'indexation et de gestion des courriers adressés par des élus}
+
+\input{ANNEXES/annexe_D.tex}
+
+\chapter[Annexe E]{Arborescence des fichiers de la base des courriers adressés par des particuliers}
+
+\input{ANNEXES/annexe_E.tex}
+
+\chapter[Annexe F]{Arborescence des fichiers de la base des courriers adressés par des élus}
+
+\input{ANNEXES/annexe_F.tex}
+
+\chapter[Annexe G]{Entrée numérique relative à la base d'indexation et de gestion des courriers adressés par des particuliers}
+
+\input{ANNEXES/annexe_G.tex}
+
+\chapter[Annexe H]{Entrée numérique relative à la base d'indexation et de gestion des courriers adressés par des élus}
+
+\input{ANNEXES/annexe_H.tex}
+
+\chapter[Annexe I]{SIP de la base d'indexation et de gestion des courriers adressés par des particuliers}
+
+\input{ANNEXES/annexe_I.tex}
+
+\chapter[Annexe J]{SIP de la base d'indexation et de gestion des courriers adressés par des élus}
+
+\input{ANNEXES/annexe_J.tex}
+
+\chapter[Annexe K]{Modalités de recherche pour la base d'indexation et de gestion des courriers adressés par des particuliers}
+
+\input{ANNEXES/annexe_K.tex}
+
+\chapter[Annexe L]{Modalités de recherche pour la base d'indexation et de gestion des courriers adressés par des élus}
+
+\input{ANNEXES/annexe_L.tex}
+
+\chapter[Annexe M]{Rapport de clôture du versement 20260285}
+
+\input{ANNEXES/annexe_M.tex}
+
+\chapter[Annexe N]{Rapport de clôture du versement 20260286}
+
+\input{ANNEXES/annexe_N.tex}
+
+\newpage{\pagestyle{empty}\cleardoublepage}
+
+%%%%%%%%%%%%%%%%%%
+
+\backmatter % glossaire, index, table des figures, table des matières.. (la bibliographie a déjà été appelée)
+
+%\printindex
+%\printglossaries[title=Glossaire]
+\listoftables
+\listoffigures
+\tableofcontents
+\end{document}

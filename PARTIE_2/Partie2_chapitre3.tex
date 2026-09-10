@@ -1,0 +1,264 @@
+% !TeX root = memoire.tex
+
+%Partie 2 chapitre 3
+%\part{Archives numériques et bases de données, quelle patrimonialisation ?}
+%\chapter{Procédure d’archivage}
+
+Ce sixième et dernier chapitre restitue la procédure d'archivage menée dans le cadre du versement pérenne et définitif des bases d’indexation et de gestion du courrier dans le SIA numérique des Archives nationales. Il s'agit de rendre compte des choix scientifiques et techniques appliqué à ce versement, du choix du scénario d’archivage jusqu’à la soumission finale de ces entrées numériques. Ce chapitre constitue ainsi une réponse concrète apportée à la problématique de ce travail par le biais de notre étude de cas.
+
+\section{Scénario d'archivage}
+
+L’archivage des bases d’indexation et de gestion des courriers par des particuliers ou des élus au ministre de l’Intérieur a été pensé comme un ensemble intellectuel et archivistique.
+
+\begin{table}[htbp]
+	\centering
+	\begin{tabular}{|c|c|c|}
+		\hline
+		20050016 & Jean-Pierre Chevènement & 1997-2000 \\
+		\hline
+		20050019 & Daniel Vaillant & 2000-2002 \\
+		\hline
+		20040347 & Nicolas Sarkozy & 2002-2004 \\
+		\hline
+		20060289 & Dominique de Villepin & 2004-2005 \\
+		\hline
+		20080564 & Nicolas Sarkozy & 2006-2007 \\
+		\hline
+		20080565 & François Baroin & 2007 \\
+		\hline
+	\end{tabular}
+	\caption{Liste des ministres de l'Intérieur concernés}
+\end{table}
+
+L’identification de deux bases de données distinctes, l’une pour les courriers adressés par des particuliers et l’autre pour les courriers adressés par des élus, administrées dans deux sections administratives différentes, nous a conduit à envisager deux scénarios d’archives et par conséquent deux entrées numériques dans le SAE des Archives nationales : 
+\begin{itemize}
+	\item une entrée numérique pour  la « base d’indexation et de gestion des courriers de particuliers adressés au ministre de l’Intérieur : application Interventions (1997-2005) » ;
+	\item une entrée numérique pour la « la base d’indexation et de gestion des courriers d’élus adressés au ministre de l’intérieur (2002-2007) ».
+\end{itemize}
+
+L’archivage des bases de données aux Archives nationales reprend la méthodologie CONSTANCE précédemment évoquée, en organisant les versements selon l’arborescence suivante:
+\begin{itemize}
+	\item Un intitulé de versement (informations de niveau haut)
+	\item Un dossier « Données » qui regroupe les fichiers de données bruts (tables d’enregistrements)
+	\item Un dossier « Informations de représentation » qui regroupe l’ensemble des fichiers nécessaires à la compréhension ou restitution de la base (dictionnaire de données, modèle de données, etc.)
+	\item Un dossier « Documentation » qui regroupe la documentation technique et archivistique associée au versement.
+\end{itemize}
+
+Pour définir une arborescence des fichiers selon la méthodologie des Archives nationales, nous nous sommes appuyés sur l’arborescence du versement de la base de gestion du courrier adressé au président François Hollande : application informatique Admimail (2012-2017) réalisé en 2024 (cote 20240306).
+
+%Image Aperçu de l’entrée numérique de la base de gestion du courrier adressé au président François Hollande (cote 20240306) ⓒ Archives nationales
+\begin{figure}[H]
+	\centering
+	\adjustbox{max width=0.7\textwidth}{\includegraphics{/home/vielmas/Desktop/MEMOIRE_LATEX/PARTIE_2/IMAGES_PARTIE2/Images_chapitre3/HOLLANDE.png}}
+	\caption{Entrée numérique de la base de gestion du courrier adressé au président François Hollande (cote 20240306) ⓒ Archives nationales}
+\end{figure}
+
+\newpage
+Le dossier « Données » de ce versement comprend à la fois les enregistrements de données (une table relative aux affaires, une table de liaison et une table des réponses) et les courriers de réponse eux-mêmes classés par année. Le dossier « Informations de représentation » contient un dictionnaire de données, accompagné d’un modèle de données. Enfin, le dossier « Documentation » fournit les instruments de recherche associés au versement ainsi que de la documentation archivistique telle qu’une table des fichiers manquants ainsi que des modalités de recherche.
+
+À partir de cet exemple, nous avons choisi d’organiser l’arborescence de nos versements selon les modalités suivantes : 
+\begin{itemize}
+	\item Pour la base d’indexation et de gestion de courriers adressés par des particuliers : 
+	\begin{itemize}[label=-]
+		\item des fichiers de documentation de niveau haut concernant la base de données elle-même, à savoir une frise chronologique des versements, un logigramme ainsi que des modalités de recherches.
+		\item un dossier « Données » contenant les différents fichiers d’enregistrement originaux (table\_dossier, table\_courrier, table\_reponse, table\_saisine, table\_reponse\_saisine), accompagnés de leur version pérenne et exploitable sous format csv.
+		\item un dossier « Informations de représentation » contenant une fiche de structure des donnés et plusieurs index thématiques (mots-clés, objets, donneurs d’ordre, signataires, services, membres du cabinet)
+		\item un dossier « Documentation » fournissant une documentation technique de la base, ainsi qu' une modélisation logique de données\footnote{Pour plus de détails sur l’arborescence de la base d’indexation et de gestion des courriers de particuliers, voir l’annexe E}.
+	\end{itemize}
+	
+	\item Pour la base d’indexation et de gestion de courriers adressés par des élus :
+	\begin{itemize}[label=-]
+		\item des fichiers de documentation de niveau haut concernant la base de données elle-même, à savoir une frise chronologique des versements, un logigramme ainsi que des modalités de recherches.
+		\item un dossier « Données » contenant les différents fichiers d’enregistrement originaux (table\_courrier, table\_documind\_SARKOZY, table\_documind\_BAROIN) accompagnés de leur version pérenne et exploitable sous format csv., ainsi que les fichiers numérisés et océrisés classé par ministre et par année.
+		\item un dossier « Informations de représentation » contenant une fiche de structure des donnés et plusieurs index thématiques (élus, partis politiques et signataires)
+		\item un dossier « Documentation » fournissant une documentation technique de la base, ainsi qu' une modélisation logique de données\footnote{Pour plus de détails sur l’arborescence de la base d’indexation et de gestion des courriers de particuliers, voir l’annexe F}.
+	\end{itemize} 
+\end{itemize}
+
+%Image Aperçu de l’arborescence des fichiers pour la base des courriers adressés par des particulier dans l’interface de l’outil ReSIP
+\begin{figure}[H]
+	\centering
+	\adjustbox{max width=0.7\textwidth}{\includegraphics{/home/vielmas/Desktop/MEMOIRE_LATEX/PARTIE_2/IMAGES_PARTIE2/Images_chapitre3/arborescence_ReSIP.png}}
+	\caption{Arborescence des fichiers pour la base des courriers adressés par des particulier dans l’interface de l’outil ReSIP}
+\end{figure}
+
+En ce qui concerne les fichiers dématérialisés des courriers adressés par des élus, nous avons choisi de classer les 55 360 fichiers scan ou OCR par ministres, par année puis par mois.
+Les fichiers ont été manipulés en masse par le biais d'instructions en shell\footnote{Un shell est un programme informatique qui sert d’interface entre un utilisateur et le système d’exploitation d’un ordinateur. Il est possible de fournir plusieurs commandes dans un script que le système d’exploitation qui les exécute.} saisies en ligne de commande (terminal) qui permet d’exécuter de manière automatique des tâches répétitives. Pour réaliser ce tri, le script saisi en ligne de commande cible la date de numérisation comprise dans le nommage du fichier :
+ 
+\begin{center}
+	\textcolor{red}{2281}\_\textcolor{orange}{2008565}\_\textcolor{brown}{001\_1\_1}\_\textcolor{green}{OCR}\_\textcolor{blue}{20070824}\textcolor{black}{0826477334017765}.
+\end{center} %texte à centrer et à mettre en couleur
+
+\textcolor{red}{2281 : : numéro d’application} 
+
+\textcolor{orange}{2008565 : cote Archives nationales}
+
+\textcolor{brown}{001\_1\_1 : nom abrégé des répertoires et sous répertoires}
+
+\textcolor{green}{OCR : Niveau de répertoire (SCA pour les scans et OCR pour la reconnaissance de caractères)}
+
+\textcolor{blue}{20070824: date sous le format aaaa/mm/jj}
+
+\textcolor{black}{0826477334017765 : numéro incrémentiel composé du numéro de dossier (7 chiffres) et du numéro de la pièce (8 chiffres)}
+
+\textcolor{purple}{RTF : extension du fichier (TIF pour les scans et RTF pour les OCR)}
+
+Dans un premier temps, nous souhaitons un dossier par ministre dans les dossiers « Numérisations » et « OCR» :
+\begin{lstlisting}[style=shellstyle]
+	vielmas:/home/vielmas/Desktop/ENTREES\_VERSEMENTS/2\_Gestion des courriers des elus (2002-2007)/1. Donnees/Numerisations/ $ mkdir Nicolas_Sarkozy Francois_Baroin
+\end{lstlisting}
+
+Dans les dossiers « Nicolas Sarkozy » et « François Baroin », nous créons des dossiers par années : 
+\begin{lstlisting}
+	vielmas:/home/vielmas/Desktop/ENTREES\_VERSEMENTS/2\_Gestion des courriers des élus (2002-2007)/1. Données/Numérisations/Nikolas\_Sarkosy/ $ mkdir 2006 2007
+\end{lstlisting}
+
+\begin{lstlisting}
+	vielmas:/home/vielmas/Desktop/ENTREES\_VERSEMENTS/2\_Gestion des courriers des élus (2002-2007)/1. Données/Numérisations/François Baroin/ $ mkdir 2007
+\end{lstlisting}
+
+Dans les dossiers « 2006 » et « 2007 », nous créons plusieurs dossiers correspondant aux différents mois de l’année : 
+\begin{lstlisting}
+	vielmas:/home/vielmas/Desktop/ENTREES\_VERSEMENTS/2\_Gestion des courriers des élus (2002-2007)/1. Données/Numérisations/Nikolas\_Sarkosy/ 2006/  $ mkdir 01_Janvier 02_Février 03_Mars 04_Avril 05_Mai 06_Juin 07_Juillet 08_Aout 09_Septembre 10_Octobre 11_Novembre 12_Decembre
+\end{lstlisting}
+
+\begin{lstlisting}
+	vielmas:/home/vielmas/Desktop/ENTREES\_VERSEMENTS/2\_Gestion des courriers des élus (2002-2007)/1. Données/Numérisations/Nikolas\_Sarkosy/ 2007/  $ mkdir 01_Janvier 02_Février 03_Mars 04_Avril 05_Mai 06_Juin 07_Juillet 08_Aout 09_Septembre 10_Octobre 11_Novembre 12_Decembre
+\end{lstlisting}
+
+\begin{lstlisting}
+	vielmas:/home/vielmas/Desktop/ENTREES\_VERSEMENTS/2\_Gestion des courriers des élus (2002-2007)/1. Données/Numérisations/François\_Baroin/2007/  $ mkdir 01_Janvier 02_Février 03_Mars 04_Avril 05_Mai 06_Juin 07_Juillet 08_Aout 09_Septembre 10_Octobre 11_Novembre 12_Decembre
+\end{lstlisting}
+
+\newpage
+Nous exécutons ensuite une commande qui cible l'élément de datation contenu dans le nommage des cible pour sélectionner uniquement les fichiers de tel ou tel mois et de telle extension, pour ensuite les déplacer dans le dossier correspondant : 
+
+\begin{lstlisting}
+	vielmas:/home/vielmas/Desktop/ENTREES\_VERSEMENTS/2\_Gestion des courriers des élus (2002-2007)/1. Données/Numérisations/François\_Baroin/2007/  $ cp -v *SCA200708*.TIF '/home/vielmas/Desktop/ENTREES_VERSEMENTS/2_Gestion des courriers des élus_2002-2007/1. Données/Numérisations/François_Baroin/2007/08_Aout'
+\end{lstlisting}
+
+Cette commande cible les fichiers de type SCA daté d’août 2007 ‘SCA200708’ et d’extension .TIF et en effectue la copie dans le dossier d’août 2007.
+
+\begin{lstlisting}
+	vielmas:/home/vielmas/Desktop/ENTREES\_VERSEMENTS/2\_Gestion des courriers des élus (2002-2007)/1. Données/Numérisations/François\_Baroin/2007/ $ cp -v *OCR200709*.RTF '/home/vielmas/Desktop/ENTREES_VERSEMENTS/2_Gestion des courriers des élus_2002-2007/1. Données/OCR/François Baroin/2007/09_Septembre' 
+\end{lstlisting}
+
+De la même manière, cette commande cible les fichiers de type OCR daté de septembre 2000 ‘OCR200709’ et en effectue la copie dans le dossier d’août 2007.
+
+%Image Arborescence des fichiers et code shell
+\begin{figure}[H]
+	\centering
+	\adjustbox{max width=0.7\textwidth}{\includegraphics{/home/vielmas/Desktop/MEMOIRE_LATEX/PARTIE_2/IMAGES_PARTIE2/Images_chapitre3/code_shell.png}}
+	\caption{Arborescence des fichiers et code shell}
+\end{figure}
+
+Une fois que cette organisation arborescente des fichiers est définie, conformément aux pratiques méthodologiques de l'institution, il convient de fournir les métadonnées descriptives nécessaires à la formation de paquets d'information conforme au standard SEDA.
+
+\newpage
+\section{Constitution du SIP}
+
+Une fois que l’arborescence des fichiers est définie puis importée dans l’outil ReSIP, la prochaine étape est de fournir des métadonnées descriptives pour chaque niveau d’unité archivistique.
+
+ReSIP est un outil qui permet de construire et de manipuler des structures d’arborescences d’archives, d’en éditer les métadonnées et de les exporter sous la forme d’un SIP. ReSIP présente les métadonnées saisies selon des balises XML conformes au standard du SEDA (Standard d’échange des données pour l’archivage)\footnote{Pour plus d’information sur ReSIP, voir la page dédiée : \url{https://www.programmevitam.fr/pages/ressources/resip/}}. 
+
+Chaque dossier et fichiers de l’arborescence deviennent des unités d’archives auxquelles sont associées des métadonnées descriptives pour chaque niveau (du groupe document à la pièce).
+Chaque niveau comporte les rubriques de description suivantes : 
+\begin{itemize}
+	\item Niveau de description : groupe de document ou pièce ; 
+	\item Titre : intitulé de l’unité d’archive (dossier ou pièce) ;
+	\item Description : description globale de l’unité d’archive (dossier ou pièce) ;
+	\item Historique de conservation : informations globales sur les modalités de versement (information de niveau haut) ou informations liées au format et à l’encodage des fichiers (pièce) ;
+	\item Type de document : fichier numérique ;
+	\item Langue : français ; 
+	\item Date de début : borne chronologique (ici la date du premier courrier référencé dans la base);
+	\item Date de fin : borne chronologique (ici la date du dernier courrier référencé dans la base).
+\end{itemize}
+
+Chaque fichier de données possède des métadonnées descriptives propres : 
+\begin{itemize}
+	\item la version de l’objet : binaryMaster\_1 (pour un fichier original) ou dissemination\_1 (pour une version équivalente qui restitue le même contenu informationnel dans un autre format ou bien dans un format identique modifié)
+	\item le nom du format : Plain Text File
+	\item le type mime\footnote{Le type mime : indique une famille de formats. Identifiant normalisé permettant de typer des documents transférés via des protocoles, comme HTTP, mais un identifiant n’est pas unique et peut être associé à plusieurs formats. Ex : application/pdf, image/tiff.} : text/plain	
+	\item un identifiant unique PRONOM\footnote{Le registre PRONOM est un outil de référence sur la connaissance technique des formats de fichiers nativement numériques. Chaque format fait l’objet d’une notice, identifiée par un PUID (PRONOM Unique identifier), qui indique les principales informations connues sur le format : nom du format, version, description, formats associés, date de mise à disposition, etc.} : x-fmt/111
+	\item la taille (en octet) : 9076609	
+	\item un identifiant VITAM de l’objet : aebqaaaaakhipfolabno4am7wicwajyaaaca
+	un fichier binaire : aebqaaaaakhipfolabno4am7wicwajyaaada;aebqaaaaakhipfolabno4am7wicwajyaaaca	
+	\item la date de dernière modification : 2010-07-07T13:30:43
+\end{itemize}
+
+Une attention particulière a également été portée sur les règles de communicabilité, diffusion et réutilisation à appliquer au versement. L’examen scientifique des bases d’indexation et de gestion de courriers adressés au ministre de l’Intérieur, au-delà d’informations personnelles de vie privée, comporte également des informations sensibles concernant des enquêtes judiciaires ou encore sur des enjeux de sécurité publique. Au regard de ces informations, des règles de gestion spécifiques encadrent la communicabilité, la diffusion et la réutilisation de ces données avec des délais spécifiques : 
+\begin{itemize}
+	\item Pour la communication des données 
+	\begin{itemize}[label=-]
+		\item la règle ACC-00020, relative à la protection de la vie privée dans le cadre du code du patrimoine, avec délai de 50 ans applicable aux informations portant atteinte à la protection de la vie privée.
+		\item la règle ACC-00024, pour les enquêtes de police judiciaire, avec un délai de 75 ans applicable aux informations relatives aux enquêtes réalisées par les services de police judiciaire [pour la base des courriers adressés par des particuliers].
+		\item la règle ACC-0018, pour la sécurité publique, un délai de 50 ans applicable aux informations portant atteinte à la sécurité publique.
+	\end{itemize}
+
+	Pour la diffusion : 
+	\begin{itemize}[label=-]
+		\item la règle DIS-00011, qui encadre une diffusion restreinte de documents non communicables mais ne comportant pas de données sensibles, avec un délai de 121 ans applicable aux documents non librement communicables en application de l’article L213-2 du code du patrimoine mais ne comportant pas de données sensibles au sens des articles 6 et 46 de la loi Informatique et Libertés. 
+		\item la règle DIS-ADM-MD, délai de 999 années pour marquer les unités d’archives dont les métadonnées ne doivent pas être diffusées en ligne.
+	\end{itemize}
+	
+	Pour la réutilisation : 
+	\begin{itemize}
+		\item la règle REU-0004, qui encadre une réutilisation restreinte de documents non librement communicables et comportant des données à caractère personnel avec un délai de 121 ans applicable aux documents non librement communicables au sens de l'article L213-2  du code du patrimoine et de la loi Informatique et Libertés.
+	\end{itemize}
+\end{itemize}
+
+Pour obtenir le détail des métadonnées renseignées pour le versement des deux bases de données, nous renvoyons aux annexes I et J.
+
+Le SIP (Submission Information Package)  ainsi obtenu se compose d’un dossier content, qui comprend l’ensemble des fichiers ou unités archivistiques du versement, accompagné d’un fichier manifeste qui contient l’ensemble des métadonnées descriptives encodées en XML.
+
+%Image shcéma SIP Sarah Ambec
+\begin{figure}[H]
+	\centering
+	\adjustbox{max width=0.7\textwidth}{\includegraphics{/home/vielmas/Desktop/MEMOIRE_LATEX/PARTIE_2/IMAGES_PARTIE2/Images_chapitre3/schema_SIP.png}}
+	\caption{Schématisation d'un SIP © Archives nationales, Sarah Ambec}
+\end{figure}
+%Image Interface de l’outil ReSIP avec les champs de métadonnées
+\begin{figure}[H]
+	\centering
+	\adjustbox{max width=0.7\textwidth}{\includegraphics{/home/vielmas/Desktop/MEMOIRE_LATEX/PARTIE_2/IMAGES_PARTIE2/Images_chapitre3/metadonnees_ReSIP.png}}
+	\caption{Interface de l’outil ReSIP avec les champs de métadonnées}
+\end{figure}
+
+Une fois que la vérification de la conformité du manifeste aux standard du SEDA, les fichiers de données et métadonnées peuvent être versés dans le SIA numérique des Archives nationales.
+
+%Image Manifeste encodé en XML conforme à la norme SEDA
+\begin{figure}[H]
+	\centering
+	\adjustbox{max width=0.7\textwidth}{\includegraphics{/home/vielmas/Desktop/MEMOIRE_LATEX/PARTIE_2/IMAGES_PARTIE2/Images_chapitre3/manifest_SEDA.png}}
+	\caption{Manifeste encodé en XML conforme à la norme SEDA}
+\end{figure}
+
+Le paquet d'information ainsi formé et vérifié quant à sa conformité au standard SEDA peut désormais être versé dans le SIA numérique des Archives nationales, à travers la création d’une entrée numérique dédiée à chacune des deux bases de données.
+
+\newpage
+\section{Entrées numériques}
+
+%Image interface entrées numériques
+\begin{figure}[H]
+	\centering
+	\adjustbox{max width=0.7\textwidth}{\includegraphics{/home/vielmas/Desktop/MEMOIRE_LATEX/PARTIE_2/IMAGES_PARTIE2/Images_chapitre3/entree_numerique_interface.png}}
+	\caption{Interface d'une entrée numérique}
+\end{figure}
+
+La dernière étape consiste à créer une entrée numérique pour chaque base de données dans le SAE des Archives nationales dans la perspective de leur archivage pérenne et définitif.
+
+Un versement dans le SIA numérique des Archives nationales se compose de cinq étapes : 
+\begin{enumerate}
+	\item la création de l’entrée : il s’agit ici de renseigner l’intitulé de l’entrée, le serveur producteur (ici le Bureau du cabinet du ministère de l’Intérieur), le service versant, le service à l’origine de l’entrée (ici la Mission intérieur), le service responsable (ici le DJI) et le domaine fonctionnel (Intérieur) ;
+	
+	\item la description du versement : il s’agit ici de renseigner des informations de contexte (modalités d’entrée, historique de conservation), de contenu (présentation du contenu, évaluation-tri-éliminations, mode de classement, accroissement), de conditions d’accès et d’utilisation (langue des documents, institution responsable de l’accès intellectuel, conditions d’accès conformément au code du patrimoine et les conditions de réutilisation) et de sources et références complémentaires (documents de même provenance, sources complémentaires, bibliographie, autres instruments de recherche) ;
+	
+	\item le transfert des données et métadonnées contenues dans le SIP accompagnés des vérifications techniques de VITAM ;
+	
+	\item le récapitulatif des données de versement ;
+	
+	\item la clôture du versement par le responsable scientifique.
+\end{enumerate}
+
+Pour plus de détails sur les informations renseignées pour les entrées numériques, nous renvoyons aux annexes G et H.
+Les entrées numériques issues de l’opération de reprise de données ont été clôturées le 30 juillet 2026, voir les procès verbaux de prise en charge des Archives nationales en annexe M et N.
